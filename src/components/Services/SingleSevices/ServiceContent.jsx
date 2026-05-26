@@ -403,7 +403,7 @@ export default function ServiceContent() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {doctors.map((value, index) => (
                   <Link
-                    to={`/doctors-profile/${value.id}`}
+                    to={`/doctors-profile/${value.slug}`}
                     key={index}
                     className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition"
                   >

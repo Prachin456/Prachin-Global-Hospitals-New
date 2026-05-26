@@ -25,7 +25,7 @@ const AllDoctors = () => {
         <div className="grid 2xl:grid-cols-4 xl:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-4 mx-auto mt-10">
           {doctors.map((value, index) => (
             <Link
-              to={`/doctors-profile/${value.id}`}
+              to={`/doctors-profile/${value.slug}`}
               key={index}
               className="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#e5e7eb] flex items-center h-[200px] hover:shadow-md transition-all duration-300 relative"
             >

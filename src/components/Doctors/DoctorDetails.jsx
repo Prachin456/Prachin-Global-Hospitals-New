@@ -13,9 +13,11 @@ export default function DoctorDetails() {
 const location = useLocation();
 
 
-  const { id } = useParams();
+const { slug } = useParams();
 
-  const doctor = doctors.find((doc) => doc.id === Number(id));
+const doctor = doctors.find(
+  (item) => item.slug === slug
+);
 
   if (!doctor) {
     return (

@@ -140,12 +140,12 @@ function App() {
 
   const services = SPECIALITIES;
   useEffect(() => {
-const lenis = new Lenis({
-  duration: 1.2,
-  smooth: true,
-});
+    const lenis = new Lenis({
+      duration: 1.2,
+      smooth: true,
+    });
 
-window.lenis = lenis;
+    window.lenis = lenis;
     function raf(time) {
       lenis.raf(time);
       requestAnimationFrame(raf);
@@ -165,7 +165,7 @@ window.lenis = lenis;
         <Route path="/about" element={<AboutPage />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/doctors" element={<DoctorsPage />} />
-       <Route path="/doctors-profile/:id" element={<DoctorDetails />} />
+        <Route path="/doctors-profile/:slug" element={<DoctorDetails />} />
         <Route path="/specialities" element={<Servicespage />} />
         <Route path="/specialities/:slug" element={<SingleService />} />
         <Route path="/contact" element={<ContactUs />} />
