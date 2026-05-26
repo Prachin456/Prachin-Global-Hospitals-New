@@ -4,8 +4,8 @@ import CountUp from "./CountUp";
 
 export default function StatsSection() {
   const stats = [
-    { value: 25, label: "Happy Patients" },
-    { value: 100, label: "Patients Treated" },
+    { value: 600, label: "Happy Patients" },
+    { value: 600, label: "Patients Treated" },
     { value: 50, label: "Expert Doctors" },
     { value: 200, label: "Successful Surgeries" },
   ];

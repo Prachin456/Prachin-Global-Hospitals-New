@@ -1,7 +1,4 @@
 import React from "react";
-import DocVideo from "../../assets/videos/Prachin global Hospital video 0.2.mp4";
-import { Link } from "react-router-dom";
-import EastIcon from "@mui/icons-material/East";
 export default function HomeProcess() {
   const steps = [
     {
@@ -20,8 +17,24 @@ export default function HomeProcess() {
       desc: "Receive personalized treatment with continuous care and monitoring to support your recovery.",
     },
   ];
-const videos = [
-    1, 2, 3, 4, 5, 6
+  const videos = [
+    "https://www.youtube.com/embed/EsolC5znH1Q",
+    "https://www.youtube.com/embed/zMOAdGLr-bw",
+    "https://www.youtube.com/embed/pnU8rC564uA",
+    "https://www.youtube.com/embed/sMl_jXBBxx8",
+    "https://www.youtube.com/embed/pYKgqa09rEo",
+    "https://www.youtube.com/embed/bwjc-goj7fI",
+    "https://www.youtube.com/embed/Zvg-lZn78ZI",
+    "https://www.youtube.com/embed/HBYTwWuk9Ig",
+    "https://www.youtube.com/embed/ror-TG8oZVs",
+    "https://www.youtube.com/embed/vtF3BpBZoSw",
+    "https://www.youtube.com/embed/vhfOUz5rs5U",
+    "https://www.youtube.com/embed/GACA8K8U3gY",
+    "https://www.youtube.com/embed/HzuzvCtT2_E",
+    "https://www.youtube.com/embed/BahKPURL3wA",
+    "https://www.youtube.com/embed/wNqoUz_7I9Q",
+    "https://www.youtube.com/embed/rBAD-u7ZlIc",
+    "https://www.youtube.com/embed/8XNmfP6LEX0",
   ];
   return (
     <div className="w-full xl:max-w-[95%] 3xl:max-w-[85%] mx-auto px-6 md:px-10 xl:px-20 py-10 ">
@@ -70,65 +83,25 @@ const videos = [
           ))}
         </div>
       </div>
-      {/* <div className="w-full flex min-h-[300px] md:min-h-[400px] xl:min-h-[80vh] justify-end rounded-[24px] flex-col relative overflow-hidden">
-        <video
-          key={DocVideo}
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="auto"
-          className="absolute inset-0 w-full h-full object-cover z-0"
-        >
-          <source src={DocVideo} type="video/mp4" />
-        </video>
-        <div className="w-[250px] flex flex-row h-full justify-center  items-center self-center z-10 relative">
-          <div className="max-w-full bg-[#FEFEFF] pt-3 px-3 rounded-t-[32px]">
-            <div className="text-center">
-              <Link
-                to="/contact"
-                className="group bg-[#094ca0] pl-4 pr-2 py-2 font-manrope text-[16px] font-medium leading-[26px] text-white rounded-full inline-flex items-center gap-3 whitespace-nowrap border border-[#094ca0] transition-all duration-300 hover:bg-transparent hover:text-[#f37721] hover:border-[#f37721]"
+      <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-[90%] mx-auto">
+        {videos.slice(0, 6).map((video, index) => (
+              <div
+                key={index}
+                className="rounded-3xl overflow-hidden shadow-md bg-white hover:shadow-xl transition duration-300"
               >
-                Contact Us
-                <span
-                  className="bg-[#E5F4FF] text-[#094ca0] rounded-full w-9 h-9 flex items-center justify-center transition-all duration-300
-    group-hover:bg-[#f5d1b9] group-hover:text-[#f37721]"
-                >
-                  <EastIcon fontSize="small" />
-                </span>
-              </Link>
-            </div>
-          </div>
-          <div className="absolute bottom-0 left-[4px] w-[32px] h-[32px] flex flex-col rounded-br-[16px] shadow-[8px_4px_0px_0px_#FEFEFF] p-0 max-w-full">
-            <div className=" w-[32px] h-full self-start shrink-0">
-              <div className="h-[32px]"></div>
-            </div>
-          </div>
-          <div className="absolute bottom-0 right-[4px] w-[32px] h-[32px] flex flex-col rounded-bl-[16px] shadow-[-8px_4px_0px_0px_#FEFEFF] p-0 max-w-full">
-            <div className=" w-[32px] h-full self-start shrink-0">
-              <div className="h-[32px]"></div>
-            </div>
-          </div>
-        </div>
-      </div> */}
-<div className="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-[90%] mx-auto">
-      {videos.map((_, index) => (
-        <div
-          key={index}
-          className="w-full aspect-video rounded-xl overflow-hidden shadow-md"
-        >
-          <iframe
-            className="w-full h-full"
-            src="https://www.youtube.com/embed/XHOmBV4js_E?rel=0&modestbranding=1"
-            title="YouTube video player"
-            frameBorder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          ></iframe>
-        </div>
-      ))}
-    </div>
+                <div className="relative w-full aspect-video">
+                  <iframe
+                    src={video}
+                    title={`video-${index}`}
+                    className="absolute top-0 left-0 w-full h-full"
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  ></iframe>
+                </div>
+              </div>
+            ))}
+      </div>
     </div>
   );
 }

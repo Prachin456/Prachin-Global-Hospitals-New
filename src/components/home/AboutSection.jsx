@@ -2,7 +2,8 @@ import React from "react";
 import doctoricon from "../../assets/icons/surgeon.png";
 import AdvancedTech from "../../assets/icons/ecg-machine.png";
 import EastIcon from "@mui/icons-material/East";
-import homeBanner from "../../assets/images/Image Collage-02.jpg";
+import StatsSection from "./StatsSection";
+import homeBanner from "../../assets/images/Image Collage-02.png";
 import { Link } from "react-router-dom";
 export default function AboutSection() {
   return (
@@ -28,12 +29,7 @@ export default function AboutSection() {
               </span>
             </h2>
             <p className="text-[#022038] text-[14px] 3xl:text-[15px]  text-justify xl:w-auto max-w-2xl font-manrope ">
-              Prachin Global Hospital is committed to delivering high-quality,
-              ethical, and compassionate healthcare through advanced technology,
-              integrated services, and evidence-based practices. We focus on
-              patient safety, clinical excellence, and innovation to provide
-              affordable, accessible, and holistic care, building a healthier
-              society for all.
+              Prachin Global Hospitals is committed to delivering high-quality, ethical, and compassionate healthcare through advanced technology, integrated services and evidence-based practices. We focus on patient safety, clinical excellence and innovation to provide affordable, accessible, holistic care and focused to build a healthier society for all.
             </p>
 
             {/* FEATURES */}
@@ -47,7 +43,7 @@ export default function AboutSection() {
                     Expert Doctor
                   </h4>
                   <p className="text-[14px] 3xl:text-[15px] font-manrope text-[#022038] xl:w-auto lg:w-2/3 w-full">
-                  Our team of highly skilled and experienced medical professionals is committed to providing top-quality healthcare with compassion and precision.
+                 Our team of highly skilled and experienced medical professionals is committed to providing top-quality healthcare with compassion and precision.
                   </p>
                 </div>
               </div>
@@ -61,7 +57,7 @@ export default function AboutSection() {
                     Advanced Technology
                   </h4>
                   <p className="text-[14px] 3xl:text-[15px] font-manrope text-[#022038] xl:w-auto lg:w-2/3 w-full">
-                   We utilize cutting-edge medical technology and modern treatments to ensure accurate diagnoses and effective care for all patients.
+                  We utilize cutting-edge medical technology and modern treatments to ensure accurate diagnoses and effective care for all patients.
                   </p>
                 </div>
               </div>

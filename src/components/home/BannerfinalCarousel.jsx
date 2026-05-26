@@ -34,7 +34,7 @@ export default function BannerfinalCarousel() {
         {/* Slide 1 */}
         <SwiperSlide>
           <div className="relative w-full h-full">
-            <div className="block xl:hidden">
+            <div className="block lg:hidden">
               <img
                 src={Mobilebanner1}
                 alt="banner1"
@@ -42,7 +42,7 @@ export default function BannerfinalCarousel() {
               />
             </div>
 
-            <div className="hidden xl:block">
+            <div className="hidden lg:block">
               <img
                 src={Desktopbanner1}
                 alt="banner1"
@@ -51,7 +51,7 @@ export default function BannerfinalCarousel() {
             </div>
 
             {/* Overlay Text */}
-            <div className="absolute inset-0 flex items-start xl:items-center pt-20 xl:pt-0">
+            {/* <div className="absolute inset-0 flex items-start xl:items-center pt-20 xl:pt-0">
               <div className="w-full xl:max-w-[1200px] 3xl:max-w-[1440px] mx-auto px-6 md:px-5">
                 <div className="w-full xl:max-w-[850px] text-center xl:text-left">
                   <h2
@@ -79,13 +79,13 @@ export default function BannerfinalCarousel() {
                   </h2>
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </SwiperSlide>
 
         {/* Slide 2 */}
         <SwiperSlide>
-           <div className="block xl:hidden">
+           <div className="block lg:hidden">
               <img
                 src={Mobilebanner2}
                 alt="banner1"
@@ -93,7 +93,7 @@ export default function BannerfinalCarousel() {
               />
             </div>
 
-            <div className="hidden xl:block">
+            <div className="hidden lg:block">
               <img
                 src={Desktopbanner2}
                 alt="banner1"

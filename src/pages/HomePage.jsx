@@ -1,4 +1,4 @@
-import React from "react";
+
 import AboutSection from "../components/home/AboutSection";
 import HomeProcess from "../components/home/HomeProcess";
 import BookAppointment from "../components/home/BookAppointment";
@@ -11,6 +11,7 @@ import HomeServicesTwo from "../components/home/HomeServicesTwo";
 import CountingValues from "../components/home/CountingValues";
 import BannerfinalCarousel from "../components/home/BannerfinalCarousel";
 export default function HomePage() {
+
   return (
     <div>
       <Reveal>

@@ -1,16 +1,13 @@
 import React from "react";
-import bg_image from "../../assets/images/about_illu.jpg";
+import bg_image from "../../assets/images/About page headers-01.jpg";
+import bg_M_image from "../../assets/images/About page  headers Mobilescreen-01.jpg";
 const AboutBanner = () => {
   return (
-    <div className=" w-full xl:bg-fixed relative mx-auto   overflow-hidden flex items-center justify-center">
+  <div className=" w-full xl:bg-fixed relative mx-auto  overflow-hidden flex items-center justify-center">
       {/* Content */}
       <div className="w-full">
-        <img src={bg_image} alt="" className="w-full  h-auto " />
-      </div>
-      <div className="text-center top-0 absolute text-white z-10 flex flex-col justify-center items-center w-full h-full xl:gap-6 gap-2">
-        <h1 className="xl:text-8xl lg:text-6xl md:text-4xl font-manrope font-semibold">
-          About Us
-        </h1>
+        <img src={bg_image} alt="" className="w-full  h-auto hidden xl:block " />
+        <img src={bg_M_image} alt="" className="w-full  h-auto  block xl:hidden " />
       </div>
     </div>
   );

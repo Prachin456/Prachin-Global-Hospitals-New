@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 import logo from "../../assets/images/Prachin Final Logo Website Size-02.png";
 
 import SPECIALITIES from "../../specialities/specialities";
-import AmbulanceIcon from "../../assets/icons/Ambulance Icon.png";
-import CallIcon from "../../assets/icons/Contact Page Icons-02.png";
-import LandlineIcon from "../../assets/icons/Landline Icon.png";
-import EmergencyIcon from "../../assets/icons/Emergancy Services Icon.png";
+import AmbulanceIcon from "../../assets/icons/Contact Page Icons-04.png";
+import CallIcon from "../../assets/icons//Contact Page Icons-02.png";
+import LandlineIcon from "../../assets/icons/Contact Page Icons-01.png";
+import EmergencyIcon from "../../assets/icons/Contact Page Icons-03.png";
 import MobileHeader from "./MobileHeader";
 import { AppContext } from "../AppContext";
 import { HashLink } from "react-router-hash-link";
@@ -28,7 +28,9 @@ export default function Header() {
   const column1 = SPECIALITIES.slice(0, colSize);
   const column2 = SPECIALITIES.slice(colSize, colSize * 2);
   const column3 = SPECIALITIES.slice(colSize * 2);
-
+  const closeMegaMenu = () => {
+    setMegaOpen(false);
+  };
   return (
     <>
       <div className="fixed top-0 left-0 w-full flex justify-center font-dm z-50 bg-white shadow-sm">
@@ -46,28 +48,28 @@ export default function Header() {
 
           <div className="hidden xl:flex flex-col items-center justify-center">
             {/* TOP INFO BAR */}
-            <div className="flex items-center justify-between gap-3 text-[15px] text-gray-700 font-medium py-2">
-              <div className="flex justify-center items-center gap-3 text-gray-700 hover:text-[#ed721d]">
+            <div className="flex items-center justify-between gap-2 2xl:gap-3 text-[14px] 3xl:text-[15px] text-gray-700 font-medium py-2">
+              <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700 hover:text-[#ed721d]">
                 <img src={AmbulanceIcon} alt="" />
-                <a href="tel:+919247575108">+91 92475 75108</a>
+                <a href="tel:+919247575108">+91 924 7575 108</a>
               </div>
-              <span className="h-5 w-px bg-[#365e8f]"></span>
-              <div className="flex justify-center items-center gap-3 text-gray-700 hover:text-[#ed721d]">
+              <span className="h-5 w-px bg-[#365e8f] hidden 2xl:flex"></span>
+              <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700 hover:text-[#ed721d]">
                 <img src={CallIcon} alt="" />
-                <a href="tel:+917036999111">+91 70369 99111</a>
+                <a href="tel:+917036999111">+91 7036 999 111</a>
               </div>
-              <span className="h-5 w-px bg-[#365e8f]"></span>
-              <div className="flex justify-center items-center gap-3 text-gray-700 hover:text-[#ed721d]">
+              <span className="h-5 w-px bg-[#365e8f] hidden 2xl:flex"></span>
+              <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700 hover:text-[#ed721d]">
                 <img src={LandlineIcon} alt="" />
-                <Link to="">08455 - 671111/99</Link>
+                <a href="tel:08455 - 671111/99">08455 - 671111/99</a>
               </div>
-              <span className="h-5 w-px bg-[#365e8f]"></span>
-              <div className="flex justify-center items-center gap-3 text-gray-700 hover:text-[#ed721d]">
+              <span className="h-5 w-px bg-[#365e8f] hidden 2xl:flex"></span>
+              <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700">
                 <img src={EmergencyIcon} alt="" />
-                <Link to="">24/7 Emergency</Link>
+                <a>24/7 Emergency</a>
               </div>
             </div>
-            <div className="w-full h-px bg-[#c5daf3]"></div>
+            <div className="w-full h-px bg-[#c5daf3] "></div>
 
             {/* DESKTOP NAVIGATION */}
             <nav className="flex items-center gap-6 lg:gap-1 xl:gap-4 3xl:gap-8 text-gray-700 font-medium relative py-5 text-[14px] 3xl:text-[15px]">
@@ -83,6 +85,7 @@ export default function Header() {
               >
                 <Link
                   to="/about"
+                  onClick={() => setAboutOpen(false)}
                   className="flex items-center gap-1 hover:text-[#ed721d]"
                 >
                   About
@@ -101,6 +104,7 @@ export default function Header() {
                   <HashLink
                     smooth
                     to="/about#our-chairman"
+                    onClick={() => setAboutOpen(false)}
                     className="w-full text-left  py-1 rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                   >
                     Leadership Team
@@ -116,6 +120,7 @@ export default function Header() {
               >
                 <Link
                   to="/doctors"
+                  onClick={() => setDoctorOpen(false)}
                   className="flex items-center gap-1 hover:text-[#ed721d]"
                 >
                   Doctors
@@ -131,10 +136,18 @@ export default function Header() {
                 <div
                   className={`absolute left-1/2 -translate-x-1/2 top-full mt-4 bg-white shadow-xl rounded-xl p-3 w-48 flex flex-col gap-2 items-center text-left transition-all duration-300 z-[9999] ${doctorOpen ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-2"}`}
                 >
-                  <Link className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1">
+                  <Link
+                    className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1"
+                    onClick={() => setDoctorOpen(false)}
+                    to="/specialities/emergency-medicine"
+                  >
                     Emergency Team
                   </Link>
-                  <Link className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1">
+                  <Link
+                    className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1"
+                    onClick={() => setDoctorOpen(false)}
+                    to="/specialities/critical-care"
+                  >
                     Critical Care
                   </Link>
                 </div>
@@ -174,6 +187,7 @@ export default function Header() {
                       <li key={item.slug}>
                         <Link
                           to={`/specialities/${item.slug}`}
+                          onClick={closeMegaMenu}
                           className="block w-full  py-1 rounded-md  hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                         >
                           {item.title}
@@ -188,6 +202,7 @@ export default function Header() {
                       <li key={item.slug}>
                         <Link
                           to={`/specialities/${item.slug}`}
+                          onClick={closeMegaMenu}
                           className="block w-full  py-1 rounded-md  hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                         >
                           {item.title}
@@ -202,6 +217,7 @@ export default function Header() {
                       <li key={item.slug}>
                         <Link
                           to={`/specialities/${item.slug}`}
+                          onClick={closeMegaMenu}
                           className="block w-full py-1 rounded-md  hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                         >
                           {item.title}
@@ -238,27 +254,39 @@ export default function Header() {
                 >
                   <Link
                     to="/gallery"
-                    onClick={() => setActiveTab(1)}
+                    onClick={() => {
+                      setActiveTab(1);
+                      setGalleryOpen(false);
+                    }}
                     className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1"
                   >
                     Photos
                   </Link>
                   <Link
                     to="/gallery"
-                    onClick={() => setActiveTab(2)}
+                    onClick={() => {
+                      setActiveTab(2);
+                      setGalleryOpen(false);
+                    }}
                     className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1"
                   >
                     Videos
                   </Link>
                   <Link
                     to="/gallery"
-                    onClick={() => setActiveTab(3)}
+                    onClick={() => {
+                      setActiveTab(3);
+                      setGalleryOpen(false);
+                    }}
                     className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1"
                   >
                     News Articles
                   </Link>
                   <Link
                     to="/happy-patients"
+                    onClick={() => {
+                      setGalleryOpen(false);
+                    }}
                     className="w-full text-left rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] py-1"
                   >
                     Happy Patients
@@ -272,7 +300,7 @@ export default function Header() {
                 onMouseEnter={() => setShowPackages(true)}
                 onMouseLeave={() => setShowPackages(false)}
               >
-                <p className="hover:text-[#ed721d] cursor-pointer flex items-center justify-center gap-1 capitalize">
+                <Link to='/health-packages' className="hover:text-[#ed721d] cursor-pointer flex items-center justify-center gap-1 capitalize">
                   Packages
                   <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none">
                     <path
@@ -282,18 +310,20 @@ export default function Header() {
                       strokeLinecap="round"
                     />
                   </svg>
-                </p>
+                </Link>
                 <div
                   className={`absolute left-1/2 -translate-x-1/2 top-full mt-4 bg-white shadow-xl rounded-xl p-3 w-48 flex flex-col gap-2 items-center transition-all duration-300 z-[9999] ${showPackages ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-2"}`}
                 >
                   <Link
                     to="/health-packages"
+                    onClick={() => setShowPackages(false)}
                     className="w-full text-left  py-1 rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                   >
                     Health Packages
                   </Link>
                   <Link
                     to="/special-offers"
+                    onClick={() => setShowPackages(false)}
                     className="w-full text-left  py-1 rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                   >
                     Special Offers
@@ -327,14 +357,20 @@ export default function Header() {
                 >
                   <Link
                     to="/careers"
-                    onClick={() => setActiveTab(1)}
+                    onClick={() => {
+                      setActiveTab(1);
+                      setCareerOpen(false);
+                    }}
                     className="w-full text-left py-1 rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                   >
                     Vacancy Positions
                   </Link>
                   <Link
                     to="/careers"
-                    onClick={() => setActiveTab(2)}
+                    onClick={() => {
+                      setActiveTab(2);
+                      setCareerOpen(false);
+                    }}
                     className="w-full text-left py-1 rounded-md hover:text-[#ed721d] px-2 hover:bg-[#feebdf] transition"
                   >
                     Internship Opportunities
@@ -349,20 +385,29 @@ export default function Header() {
           </div>
 
           {/* RIGHT SIDE BUTTONS */}
-          <div className="hidden sm:flex items-center border border-[#094ca0] rounded-md overflow-hidden">
+          <div className="hidden sm:flex items-center border border-[#094ca0] rounded-md overflow-hidden w-[300px]">
             <Link
               to="/contact"
               onMouseEnter={() => setHovered("left")}
               onMouseLeave={() => setHovered(null)}
-              className={`px-4 py-2 flex items-center justify-center font-medium transition-all duration-200 ${hovered === "right" || hovered === "left" ? "bg-white text-[#094ca0]" : "bg-[#094ca0] text-white"}`}
+              className={`flex-1 text-center px-4 py-2 flex items-center justify-center font-medium transition-all duration-200 ${
+                hovered === "right" || hovered === "left"
+                  ? "bg-white text-[#094ca0]"
+                  : "bg-[#094ca0] text-white"
+              }`}
             >
               Book a visit
             </Link>
+
             <Link
-              to="/quick-contact"
+              to="tel:+919247575108"
               onMouseEnter={() => setHovered("right")}
               onMouseLeave={() => setHovered(null)}
-              className={`px-4 py-2 flex items-center justify-center font-medium border-l border-[#094ca0] transition-all duration-200 ${hovered === "right" || hovered === "left" ? "bg-[#094ca0] text-white" : "text-[#094ca0]"}`}
+              className={`flex-1 text-center px-4 py-2 flex items-center justify-center font-medium border-l border-[#094ca0] transition-all duration-200 ${
+                hovered === "right" || hovered === "left"
+                  ? "bg-[#094ca0] text-white"
+                  : "text-[#094ca0]"
+              }`}
             >
               Quick contact
             </Link>

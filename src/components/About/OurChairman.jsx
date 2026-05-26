@@ -1,16 +1,20 @@
 import React from "react";
-import homeBanner from "../../assets/images/chairman_b-01.jpg";
+import homeBanner from "../../assets/images/Founder Image copy.jpg";
 export default function OurChairman() {
   return (
     <section
       id="our-chairman"
       className=" 3xl:max-w-[80%] w-[95%] bg-[#c8dded] mx-auto md:px-10 px-5 rounded-3xl py-10 "
     >
-      <div className=" grid xl:grid-cols-2 grid-cols-1 xl:gap-10  gap-4 items-center ">
+      <div className=" flex xl:flex-row flex-col  xl:gap-10  gap-4 items-center ">
         {/* LEFT IMAGE */}
         <div className="relative ">
           <div className=" object-cover overflow-hidden ">
-            <img src={homeBanner} alt="" className=" rounded-3xl " />
+            <img
+              src={homeBanner}
+              alt=""
+              className=" rounded-3xl w-full h-auto"
+            />
           </div>
         </div>
 
@@ -56,7 +60,8 @@ export default function OurChairman() {
             Under his leadership, the organisation continues to grow with the
             focus on innovation, clinical excellence and ethical practices. His
             unwavering commitment to service and his people-first approach have
-            made Prachin Global Hospitals a trusted land mark in healthcare.
+            made Prachin Global Hospitals a trusted land mark in healthcare of
+            Telangana.
           </p>
         </div>
       </div>

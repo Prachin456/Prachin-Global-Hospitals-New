@@ -6,13 +6,9 @@ import EastIcon from "@mui/icons-material/East";
 import { Link } from "react-router-dom";
 import fallback1 from "../../../assets/images/Services/shot-operating-room-assistant-hands-out-instruments-surgeons-operation-surgeons-perform-operation-professional-medical-doctors-performing-surgery.jpg";
 import fallback2 from "../../../assets/images/Services/doctor-checking-patient.jpg";
-import image3 from "../../../assets/images/Services/4811589_49643 0-01.jpg";
-
 
 export default function ServiceContent() {
   const { slug } = useParams();
-;
-
   const data = SPECIALITIES.find((item) => item.slug === slug);
 
   if (!data) return <div className="text-center py-20">Service Not Found</div>;
@@ -47,6 +43,11 @@ export default function ServiceContent() {
           {/* DIAGNOSTICS SECTION */}
           {(s.diagnostics || s.diagnosticsDescription) && (
             <div className="font-manrope">
+              {s.diagnosticsMainTitle && (
+                <h2 className="text-[18px] md:text-[20px] font-bold ">
+                  {s.diagnosticsMainTitle}
+                </h2>
+              )}
               {s.diagnosticsTitle && (
                 <h3 className="text-[16px] md:text-[18px] font-bold ">
                   {s.diagnosticsTitle}
@@ -57,17 +58,16 @@ export default function ServiceContent() {
                   {s.diagnosticsDescription}
                 </p>
               )}
-              {s.diagnosticsDescription2 && (
-                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] mb-2">
-                  {s.diagnosticsDescription2}
-                </p>
-              )}
               {s.diagnosticssubtitle && (
                 <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] mb-2">
                   {s.diagnosticssubtitle}
                 </p>
               )}
-
+              {s.diagnosticsSubHeading && (
+                <h4 className="text-[#2f373e] text-[14px] 3xl:text-[15px] font-bold leading-relaxed mb-2">
+                  {s.diagnosticsSubHeading}
+                </h4>
+              )}
               {s.diagnostics && (
                 <div className="grid grid-cols-1 xl:grid-cols-2 gap-x-10  text-[#2f373e] text-[14px] 3xl:text-[15px]">
                   {s.diagnostics.map((item, i) => (
@@ -80,6 +80,11 @@ export default function ServiceContent() {
                     </div>
                   ))}
                 </div>
+              )}
+              {s.diagnosticsDescription2 && (
+                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] my-2">
+                  {s.diagnosticsDescription2}
+                </p>
               )}
             </div>
           )}
@@ -98,7 +103,7 @@ export default function ServiceContent() {
                 </p>
               )}
               {s.proceduresSubTitle && (
-                <p className=" text-[#2f373e] text-[16px] md:text-[18px] font-bold mb-2">
+                <p className=" text-[#2f373e] text-[16px] md:text-[18px] font-bold mt-2">
                   {s.proceduresSubTitle}
                 </p>
               )}
@@ -156,13 +161,10 @@ export default function ServiceContent() {
           {s.Majorconditions && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 font-manrope">
               {s.Majorconditions.map((item, i) => (
-                <div key={i} className="bg-[#f5f7fa] p-6 rounded-2xl">
+                <div key={i} className="bg-[#c8dded] px-6 py-2 rounded-2xl">
                   <h4 className=" text-[16px] md:text-[18px] font-bold mb-2">
                     {item.title}
                   </h4>
-                  <p className="text-[#555] text-[14px] 3xl:text-[15px]">
-                    {item.description}
-                  </p>
                 </div>
               ))}
             </div>
@@ -255,7 +257,9 @@ export default function ServiceContent() {
               <h3 className="text-[16px] md:text-[18px] font-bold mb-2">
                 {s.screeningTitle}
               </h3>
-
+              <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed">
+                {s.screeningSubTitle}
+              </p>
               {/* Sports Medicine List */}
               {s.screeningContentList && (
                 <div className="grid grid-cols-1 md:grid-cols-2 text-[14px] 3xl:text-[15px]">
@@ -278,9 +282,10 @@ export default function ServiceContent() {
               {s.packages && s.packages.length > 0 && (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-2">
                   {s.packages.map((pkg, i) => (
-                    <div
+                    <Link
                       key={i}
-                      className="flex justify-between items-center bg-[#c8dded] p-6 rounded-2xl"
+                      to="/health-packages"
+                      className="flex justify-between items-center bg-[#c8dded] p-6 rounded-2xl hover:shadow-md transition cursor-pointer"
                     >
                       <div>
                         <h4 className="text-[16px] md:text-[18px] font-bold">
@@ -290,10 +295,11 @@ export default function ServiceContent() {
                           {pkg.description}
                         </p>
                       </div>
+
                       <div className="bg-white rounded-xl w-12 h-12 flex items-center justify-center">
                         <EastIcon className="text-[#094ca0]" />
                       </div>
-                    </div>
+                    </Link>
                   ))}
                 </div>
               )}
@@ -308,7 +314,9 @@ export default function ServiceContent() {
                   {s.technologiesTitle}
                 </h3>
               )}
-
+              <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed">
+                {s.technologiesSubTitle}
+              </p>
               {s.technologies && s.technologies.length > 0 && (
                 <div className="">
                   {s.technologies.map((item, i) => (
@@ -328,8 +336,47 @@ export default function ServiceContent() {
                   {s.technologiesNote}
                 </p>
               )}
+              {s.technologiesNote2 && (
+                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed italic">
+                  {s.technologiesNote2}
+                </p>
+              )}
             </div>
           )}
+          {/* WHY CHOOSE US */}
+          {s.whychoosetitle && s.whychoosepoints && (
+            <div className="font-manrope">
+              <h3 className="text-[16px] md:text-[18px] font-bold my-2">
+                {s.whychoosetitle}
+              </h3>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 text-[14px] 3xl:text-[15px]">
+                {s.whychoosepoints.map((item, i) => (
+                  <div
+                    key={i}
+                    className="flex items-start gap-2 text-[14px] 3xl:text-[15px]"
+                  >
+                    <DoneIcon
+                      fontSize="small"
+                      className="text-[#094ca0] mt-1 flex-shrink-0"
+                    />
+
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+          <div>
+            <h3 className="text-[16px] md:text-[18px] font-bold mb-2 italic">
+              {s.QuotationTitle}
+            </h3>
+            {s.Quotationcontent && (
+              <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed">
+                {s.Quotationcontent}
+              </p>
+            )}
+          </div>
 
           {/* IMAGES */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
@@ -349,40 +396,40 @@ export default function ServiceContent() {
         </div>
 
         {/* RIGHT SIDE - STICKY */}
-        <div className="w-full xl:w-[40%] relative my-10 xl:my-0">
-          <div className="sticky top-40 space-y-6 bg-[#c8dded] rounded-[20px] p-8">
-            {/* GRID HERE */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {doctors.map((value, index) => (
-                <Link
-                  to="/doctors-profile"
-                  key={index}
-                  className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition"
-                >
-                  {/* Passport Image */}
-                  <div className="w-[120px] h-[120px] rounded-xl overflow-hidden mb-3">
-                    <img
-                      src={value.image}
-                      alt={value.name}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+        {doctors?.length > 0 && (
+          <div className="w-full xl:w-[40%] relative my-10 xl:my-0">
+            <div className="sticky top-40 space-y-6 bg-[#c8dded] rounded-[20px] p-8">
+              {/* GRID HERE */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {doctors.map((value, index) => (
+                  <Link
+                    to={`/doctors-profile/${value.id}`}
+                    key={index}
+                    className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition"
+                  >
+                    {/* Passport Image */}
+                    <div className="w-[120px] h-[120px] rounded-xl overflow-hidden mb-3">
+                      <img
+                        src={value.image}
+                        alt={value.name}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
 
-                  {/* Info */}
-                  <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
-                    {value.name}
-                  </h3>
+                    {/* Info */}
+                    <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
+                      {value.name}
+                    </h3>
 
-                  <p className="text-[#4D6E76] text-[13px] mt-1">
-                    {value.dignity}
-                  </p>
-
-                  <p className="text-[#7b8a8f] text-[12px]">{value.degree}</p>
-                </Link>
-              ))}
+                    <p className="text-[#4D6E76] text-[13px] mt-1">
+                      {value.dignity}
+                    </p>
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
-        </div>
+        )}
       </div>
     </section>
   );

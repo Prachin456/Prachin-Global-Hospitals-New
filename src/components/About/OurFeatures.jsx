@@ -14,68 +14,66 @@ import icon_12 from "../../assets/icons/icon (12).png";
 
 const OurFeatures = () => {
   const feature = [
-    {
-      id: 1,
-      title: `MRI - 1.5 TESLA - AI INTEGRATED`,
-      image: icon_1,
-    },
-    {
-      id: 2,
-      title: `CT SCAN`,
-      image: icon_2,
-    },
-    {
-      id: 1,
-      title: `DIGITAL MAMOGAPHY`,
-      image: icon_3,
-    },
-    {
-      id: 1,
-      title: `BONE MINERAL DENSITY`,
-      image: icon_4,
-    },
-    {
-      id: 1,
-      title: `4K LAPAROSCOPY`,
-      image: icon_5,
-    },
-    {
-      id: 1,
-      title: `CALPOSCOPY -HISTOSCOPY`,
-      image: icon_6,
-    },
-    {
-      id: 1,
-      title: `EEG 64 BIT`,
-      image: icon_7,
-    },
-    {
-      id: 1,
-      title: `ENMG 6 CHANNEL`,
-      image: icon_8,
-    },
-    {
-      id: 1,
-      title: `NEURO 3D MICROSCOPE`,
-      image: icon_9,
-    },
-    {
-      id: 1,
-      title: `ENT MICROSCOPE -KARTZEISS`,
-      image: icon_10,
-    },
-    {
-      id: 1,
-      title: `ARTHROSCOPY UNIT
-`,
-      image: icon_11,
-    },
-    {
-      id: 1,
-      title: `EEG WITH SLEEP LAB -32
-CHANNEL`,
-      image: icon_12,
-    },
+   {
+  id: 1,
+  title: `MRI - 1.5 TESLA - AI INTEGRATED`,
+  image: icon_1,
+},
+{
+  id: 2,
+  title: `CT SCAN`,
+  image: icon_2,
+},
+{
+  id: 3,
+  title: `DIGITAL MAMMOGRAPHY`,
+  image: icon_3,
+},
+{
+  id: 4,
+  title: `BONE MINERAL DENSITY`,
+  image: icon_4,
+},
+{
+  id: 5,
+  title: `4K LAPAROSCOPY`,
+  image: icon_5,
+},
+{
+  id: 6,
+  title: `COLPOSCOPY - HYSTEROSCOPY`,
+  image: icon_6,
+},
+{
+  id: 7,
+  title: `EEG 64 BIT`,
+  image: icon_7,
+},
+{
+  id: 8,
+  title: `ENMG 6 CHANNEL`,
+  image: icon_8,
+},
+{
+  id: 9,
+  title: `NEURO 3D MICROSCOPE`,
+  image: icon_9,
+},
+{
+  id: 10,
+  title: `ENT MICROSCOPE - KARL ZEISS`,
+  image: icon_10,
+},
+{
+  id: 11,
+  title: `ARTHROSCOPY UNIT`,
+  image: icon_11,
+},
+{
+  id: 12,
+  title: `EEG WITH SLEEP LAB - 32 CHANNEL`,
+  image: icon_12,
+},
   ];
   return (
     <div className="xl:max-w-[95%] 3xl:max-w-[85%] w-[95%] mx-auto pt-10">
