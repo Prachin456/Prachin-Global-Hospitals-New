@@ -1020,36 +1020,38 @@ const SPECIALITIES = [
       ],
       images: [sports1, sports2],
     },
-    // doctors: [
-    //   {
-    //     id: 1,
-    //     name: "DR MADHUSUDHAN KOGILA",
-    //     dignity: "CONSULTANT PHYSIOTHERAPIST",
-    //     degree: "MASTERS IN SPORTS AND MUSCULOSKELETAL REHABILITATION",
-    //     image: Doctor1,
-    //   },
-    //   {
-    //     id: 2,
-    //     name: "Dr. Meera Sharma",
-    //     dignity: "CTVS Specialist",
-    //     degree: "MS, MCh (Cardiothoracic Surgery)",
-    //     image: Doctor1,
-    //   },
-    //   {
-    //     id: 3,
-    //     name: "Dr. Kiran Kumar",
-    //     dignity: "Interventional Cardiologist",
-    //     degree: "MD, DNB (Cardiology)",
-    //     image: Doctor1,
-    //   },
-    //   {
-    //     id: 4,
-    //     name: "Dr. Sneha Patel",
-    //     dignity: "Cardiac Electrophysiologist",
-    //     degree: "MD, Fellowship in EP",
-    //     image: Doctor1,
-    //   },
-    // ],
+    doctors: [
+        {
+        id: 1,
+        name: "DR RAMESH CHANDRA VADAPALLI ",
+        dignity:
+          "SENIOR CONSULTANT JOINT REPLACEMENT, ARTHROSCOPY & SPORTS MEDICINE SURGEON",
+        degree:
+          "MS (ORTHO-MANIPAL), FIJR, FISM (ARTHOSCOPY, JOINT REPLACEMENTS & PEDIATRIC ORTHO) & SPORTS MEDICINE ",
+        image: RAMESH,
+      },
+      // {
+      //   id: 2,
+      //   name: "Dr. Meera Sharma",
+      //   dignity: "CTVS Specialist",
+      //   degree: "MS, MCh (Cardiothoracic Surgery)",
+      //   image: Doctor1,
+      // },
+      // {
+      //   id: 3,
+      //   name: "Dr. Kiran Kumar",
+      //   dignity: "Interventional Cardiologist",
+      //   degree: "MD, DNB (Cardiology)",
+      //   image: Doctor1,
+      // },
+      // {
+      //   id: 4,
+      //   name: "Dr. Sneha Patel",
+      //   dignity: "Cardiac Electrophysiologist",
+      //   degree: "MD, Fellowship in EP",
+      //   image: Doctor1,
+      // },
+    ],
   },
   {
     slug: "vascular-surgery",
