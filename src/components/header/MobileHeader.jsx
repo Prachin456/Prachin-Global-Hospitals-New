@@ -40,12 +40,12 @@ export default function MobileHeader({ open, setOpen }) {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 pr-3">
                 <img src={AmbulanceIcon} alt="" />
-                <a href="tel:+919247575108">+91 92475 75108</a>
+                <a href="tel:+919247575108">+91 924 7575 108</a>
               </div>
               <div className="h-5 w-px bg-[#365e8f]" />
               <div className="flex items-center gap-2 pl-3">
                 <img src={CallIcon} alt="" />
-                <a href="tel:+917036999111">+91 70369 99111</a>
+                <a href="tel:+917036999111">+91 7036 999 111</a>
               </div>
             </div>
 
@@ -57,7 +57,7 @@ export default function MobileHeader({ open, setOpen }) {
               <div className="h-5 w-px bg-[#365e8f]" />
               <div className="flex items-center gap-2 pl-3">
                 <img src={EmergencyIcon} alt="" />
-                <a href="tel:+917036999111">24/7 Emergency</a>
+                <a>24/7 Emergency</a>
               </div>
             </div>
           </div>
@@ -66,14 +66,14 @@ export default function MobileHeader({ open, setOpen }) {
           <div className="hidden md:flex items-center justify-center gap-4 py-2">
             <div className="flex items-center gap-2">
               <img src={AmbulanceIcon} alt="" />
-              <a href="tel:+919247575108">+91 92475 75108</a>
+              <a href="tel:+919247575108">+91 924 7575 108</a>
             </div>
 
             <div className="h-5 w-px bg-[#365e8f]" />
 
             <div className="flex items-center gap-2">
               <img src={CallIcon} alt="" />
-              <a href="tel:+917036999111">+91 70369 99111</a>
+              <a href="tel:+917036999111">+91 7036 999 111</a>
             </div>
 
             <div className="h-5 w-px bg-[#365e8f]" />
@@ -87,7 +87,7 @@ export default function MobileHeader({ open, setOpen }) {
 
             <div className="flex items-center gap-2">
               <img src={EmergencyIcon} alt="" />
-              <a href="tel:+917036999111">24/7 Emergency</a>
+              <a >24/7 Emergency</a>
             </div>
           </div>
         </div>

@@ -51,12 +51,12 @@ export default function Header() {
             <div className="flex items-center justify-between gap-2 2xl:gap-3 text-[14px] 3xl:text-[15px] text-gray-700 font-medium py-2">
               <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700 hover:text-[#ed721d]">
                 <img src={AmbulanceIcon} alt="" />
-                <a href="tel:+919247575108">+91 92475 75108</a>
+                <a href="tel:+919247575108">+91 924 7575 108</a>
               </div>
               <span className="h-5 w-px bg-[#365e8f] hidden 2xl:flex"></span>
               <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700 hover:text-[#ed721d]">
                 <img src={CallIcon} alt="" />
-                <a href="tel:+917036999111">+91 70369 99111</a>
+                <a href="tel:+917036999111">+91 7036 999 111</a>
               </div>
               <span className="h-5 w-px bg-[#365e8f] hidden 2xl:flex"></span>
               <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700 hover:text-[#ed721d]">
@@ -64,9 +64,9 @@ export default function Header() {
                 <a href="tel:08455 - 671111/99">08455 - 671111/99</a>
               </div>
               <span className="h-5 w-px bg-[#365e8f] hidden 2xl:flex"></span>
-              <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700 hover:text-[#ed721d]">
+              <div className="flex justify-center items-center gap-1 2xl:gap-3 text-gray-700">
                 <img src={EmergencyIcon} alt="" />
-                <a href="tel:+917036999111">24/7 Emergency</a>
+                <a>24/7 Emergency</a>
               </div>
             </div>
             <div className="w-full h-px bg-[#c5daf3] "></div>

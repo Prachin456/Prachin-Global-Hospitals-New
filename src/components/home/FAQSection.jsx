@@ -5,8 +5,8 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
-    q: " Why Choose Prachin Hospital? ",
-    a: "Prachin Hospital is committed to compassionate, patient-centered care with a team of highly experienced specialists. We combine advanced medical technology with personalized treatment plans to ensure the best possible outcomes for our patients across all departments.",
+    q: " Why Choose Prachin Global Hospitals? ",
+    a: "Prachin Global Hospitals is committed to compassionate, patient-centered care with a team of highly experienced specialists. We combine advanced medical technology with personalized treatment plans to ensure the best possible outcomes for our patients across all departments.",
   },
   {
     q: " What services does Prachin Global Hospitals offer? ",
@@ -17,12 +17,12 @@ const faqs = [
     a: "Yes! Emergency services and support are available around the clock.",
   },
   {
-    q: " Is Prachin Hospital a multispeciality hospital?",
-    a: "Yes, Prachin Hospital is a multispeciality hospital.",
+    q: " Is Prachin Global Hospitals a multispeciality hospital?",
+    a: "Yes, Prachin Global Hospitals is a multispeciality hospital.",
   },
   {
     q: "Are diagnostic services available at the hospital?",
-    a: "Yes, Prachin Hospital offers in-house diagnostic facilities.",
+    a: "Yes, Prachin Global Hospitals offers in-house diagnostic facilities.",
   },
   {
     q: "Do you provide health checkup packages?",

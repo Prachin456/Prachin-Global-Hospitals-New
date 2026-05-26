@@ -150,7 +150,7 @@ export default function BookAppointment({ className = "" }) {
 
             <p className="text-white leading-[26px] text-[12px] md:text-[14px] 3xl:text-[15px] font-manrope w-[75%] my-5">
               Schedule your healthcare visit in just a few steps. Fill out the
-              form below and our team will confirm your appointment immediately.
+              form and our team will confirm your appointment immediately.
             </p>
 
             <Link
@@ -158,7 +158,7 @@ export default function BookAppointment({ className = "" }) {
               className="group flex items-center justify-between bg-[#094ca0] text-white px-6 py-3 rounded-full w-fit gap-4 border border-[#094ca0] hover:bg-transparent hover:text-[#f37721] hover:border-[#f37721] transition-all duration-300 absolute bottom-14"
             >
               <span className="font-medium font-manrope text-[12px] md:text-[14px] 3xl:text-[15px] capitalize">
-                Get Free Consultation
+                Book Your Consultation
               </span>
               <span className="bg-[#E5F4FF] text-[#094ca0] rounded-full w-9 h-9 flex items-center justify-center text-lg transition-all duration-300 group-hover:bg-[#f5d1b9] group-hover:text-[#f37721]">
                 <EastIcon fontSize="small" />

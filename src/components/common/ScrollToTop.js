@@ -1,12 +1,16 @@
-import { useLayoutEffect } from "react";
+import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const ScrollToTop = () => {
-  const { pathname } = useLocation();
+  const location = useLocation();
 
-  useLayoutEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+  useEffect(() => {
+    if (window.lenis) {
+      window.lenis.scrollTo(0, {
+        immediate: true,
+      });
+    }
+  }, [location]);
 
   return null;
 };

@@ -1,31 +1,40 @@
-import React, { useEffect } from "react";
-import bg_image from "../../assets/images/For Patient  Page Header-02.jpg";
+import bg_image from "../../assets/images/Patient Services Page Header-02.jpg";
+import bg_image_M from "../../assets/images/Patient Services  Page Header mobilescreen-02.jpg";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 import RoundTheClock from "./RoundTheClock";
 import OurFeatures from "../About/OurFeatures";
 import hospital from "../../assets/images/about_us_aside.jpg";
 const PatientServices = () => {
   const sharedprivateRoom = [
-    "peadiatric icu and nicu (level iii)",
-    "advanced endoscopy & ercp suite",
-    "specialised gyneac department (2 labour rooms, ot and dedicated gyneac icu)",
-    "micu, sicu, ccu with 70 beds each icu with isolation units",
-    "ambient special rooms and suite rooms",
-    "ent and dental clinics",
+    "Pediatric ICU and NICU (Level III)",
+    "Advanced Endoscopy & ERCP Suite",
+    "Specialized Gynecology Department (2 Labour Rooms, OT and Dedicated Gynecology ICU)",
+    "MICU, SICU, CCU with 70 beds each, ICU with isolation units",
+    "Ambient Special Rooms and Suite Rooms",
+    "ENT and Dental Clinics",
   ];
   return (
     <>
       <div className=" w-full xl:bg-fixed relative mx-auto   overflow-hidden flex items-center justify-center">
-      {/* Content */}
-      <div className="w-full">
-        <img src={bg_image} alt="" className="w-full  h-auto " />
-      </div>
-      {/* <div className="text-center top-0 absolute text-white z-10 flex flex-col justify-center items-center w-full h-full xl:gap-6 gap-2">
+        {/* Content */}
+        <div className="w-full">
+          <img
+            src={bg_image}
+            alt=""
+            className="w-full  h-auto hidden xl:block "
+          />
+          <img
+            src={bg_image_M}
+            alt=""
+            className="w-full  h-auto  block xl:hidden "
+          />
+        </div>
+        {/* <div className="text-center top-0 absolute text-white z-10 flex flex-col justify-center items-center w-full h-full xl:gap-6 gap-2">
         <h1 className="xl:text-8xl lg:text-6xl md:text-4xl font-manrope font-semibold">
           Patients Services
         </h1>
       </div> */}
-    </div>
+      </div>
       <div className="xl:max-w-[90%] 3xl:max-w-[72%] w-[95%] grid lg:grid-cols-2 gap-10 font-manrope  mx-auto py-10">
         {/* Hero Section */}
         <div>

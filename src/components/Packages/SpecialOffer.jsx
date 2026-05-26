@@ -1,4 +1,4 @@
-import special_offer from "../../assets/images/Home page headers-02.jpg";
+import special_offer from "../../assets/images/Special Offer Package design-01.jpg";
 export default function SpecialOffer() {
   return (
     <div className=" font-manrope xl:max-w-[60%]  w-[95%] mx-auto pb-10">

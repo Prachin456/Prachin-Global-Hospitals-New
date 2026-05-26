@@ -101,7 +101,7 @@ export default function BookAppointmentMobile() {
           to="/contact"
           className="group mt-8 flex items-center bg-[#094ca0] text-white px-6 py-3 rounded-full w-fit gap-4 border"
         >
-          Get Free Consultation <EastIcon />
+          Book Your Consultation <EastIcon />
         </Link>
       </div>
 

@@ -12,29 +12,29 @@ const GalleryTabs = () => {
   const [selectedEvent, setSelectedEvent] = useState(null);
   const [selectedIndex, setSelectedIndex] = useState(null);
   const [visibleCount, setVisibleCount] = useState(12);
-useEffect(() => {
-  const handleKeyDown = (e) => {
-    if (selectedIndex === null) return;
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (selectedIndex === null) return;
 
-    if (e.key === "ArrowRight") {
-      nextImage();
-    }
+      if (e.key === "ArrowRight") {
+        nextImage();
+      }
 
-    if (e.key === "ArrowLeft") {
-      prevImage();
-    }
+      if (e.key === "ArrowLeft") {
+        prevImage();
+      }
 
-    if (e.key === "Escape") {
-      closeModal();
-    }
-  };
+      if (e.key === "Escape") {
+        closeModal();
+      }
+    };
 
-  window.addEventListener("keydown", handleKeyDown);
+    window.addEventListener("keydown", handleKeyDown);
 
-  return () => {
-    window.removeEventListener("keydown", handleKeyDown);
-  };
-}, [selectedIndex, selectedEvent]);
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [selectedIndex, selectedEvent]);
   /* ---------------- IMPORT ALL IMAGES ---------------- */
 
   const importAll = (r) => {
@@ -86,7 +86,7 @@ useEffect(() => {
   const galleryEvents = [
     {
       id: 1,
-      title: "Hospital Images",
+      title: "Facility Images",
       thumbnail: hospitalPhotos[0],
       images: hospitalPhotos,
     },
@@ -119,20 +119,25 @@ useEffect(() => {
   ];
 
   /* ---------------- VIDEOS ---------------- */
-const videos = [
-  "https://www.youtube.com/embed/ror-TG8oZVs",
-  "https://www.youtube.com/embed/HBYTwWuk9Ig",
-  "https://www.youtube.com/embed/Zvg-lZn78ZI",
-
-  "https://www.youtube.com/embed/vtF3BpBZoSw",
-  "https://www.youtube.com/embed/vhfOUz5rs5U",
-  "https://www.youtube.com/embed/GACA8K8U3gY",
-  "https://www.youtube.com/embed/HzuzvCtT2_E",
-  "https://www.youtube.com/embed/BahKPURL3wA",
-  "https://www.youtube.com/embed/wNqoUz_7I9Q",
-  "https://www.youtube.com/embed/rBAD-u7ZlIc",
-  "https://www.youtube.com/embed/8XNmfP6LEX0",
-];
+  const videos = [
+    "https://www.youtube.com/embed/EsolC5znH1Q",
+    "https://www.youtube.com/embed/zMOAdGLr-bw",
+    "https://www.youtube.com/embed/pnU8rC564uA",
+    "https://www.youtube.com/embed/sMl_jXBBxx8",
+    "https://www.youtube.com/embed/pYKgqa09rEo",
+    "https://www.youtube.com/embed/bwjc-goj7fI",
+    "https://www.youtube.com/embed/Zvg-lZn78ZI",
+    "https://www.youtube.com/embed/HBYTwWuk9Ig",
+    "https://www.youtube.com/embed/ror-TG8oZVs",
+    "https://www.youtube.com/embed/vtF3BpBZoSw",
+    "https://www.youtube.com/embed/vhfOUz5rs5U",
+    "https://www.youtube.com/embed/GACA8K8U3gY",
+    "https://www.youtube.com/embed/HzuzvCtT2_E",
+    "https://www.youtube.com/embed/BahKPURL3wA",
+    "https://www.youtube.com/embed/wNqoUz_7I9Q",
+    "https://www.youtube.com/embed/rBAD-u7ZlIc",
+    "https://www.youtube.com/embed/8XNmfP6LEX0",
+  ];
 
   const blogs = [];
 

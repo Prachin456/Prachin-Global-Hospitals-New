@@ -1,15 +1,10 @@
-import React, { useEffect } from "react";
+
 import ArticleIcon from "@mui/icons-material/Article";
 import blogimg from "../../assets/images/blog_topic_img.jpg";
 import WestIcon from "@mui/icons-material/West";
 import { Link } from "react-router-dom";
 const BlogsSingle = () => {
-  useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  });
+
   return (
     <div className="xl:max-w-[1440px] mx-auto py-10 xl:py-24 px-3 md:px-10 xl:px-20">
       {/* Heading */}

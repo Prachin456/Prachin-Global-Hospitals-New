@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
-import bg_image from "../../assets/images/For Patient  Page Header-01.jpg";
+import bg_image from "../../assets/images/Patient Resources Page Header-01.jpg";
+import bg_image_M from "../../assets/images/Patient Resources  Page Header mobilescreen-01.jpg";
 
 import EastIcon from "@mui/icons-material/East";
 import Insurances from "../common/Insurances";
@@ -150,7 +151,8 @@ const PatientResources = () => {
      <div className=" w-full xl:bg-fixed relative mx-auto   overflow-hidden flex items-center justify-center">
       {/* Content */}
       <div className="w-full">
-        <img src={bg_image} alt="" className="w-full  h-auto " />
+        <img src={bg_image} alt="" className="w-full  h-auto  hidden xl:block " />
+        <img src={bg_image_M} alt="" className="w-full  h-auto   block xl:hidden" />
       </div>
       {/* <div className="text-center top-0 absolute text-white z-10 flex flex-col justify-center items-center w-full h-full xl:gap-6 gap-2">
         <h1 className="xl:text-8xl lg:text-6xl md:text-4xl font-manrope font-semibold">

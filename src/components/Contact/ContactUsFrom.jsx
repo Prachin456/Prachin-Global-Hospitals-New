@@ -464,7 +464,7 @@ const ContactUsFrom = () => {
                   href="tel:+919247575108"
                   className="hover:text-[#094ca0] duration-300"
                 >
-                  +91 92475 75108
+                  +91 924 7575 108
                 </a>
               </span>
 
@@ -476,7 +476,7 @@ const ContactUsFrom = () => {
                   href="tel:+917036999111"
                   className="hover:text-[#094ca0] duration-300"
                 >
-                  +91 70369 99111
+                  +91 7036 999 111
                 </a>
               </span>
 
@@ -591,7 +591,7 @@ const ContactUsFrom = () => {
                 target="_blank"
               >
                 <b className="text-[13px] md:text-[15px] 3xl:text-[16px]">Prachin Global Hospitals</b> <br /> Survey No 52/AA,
-                Indresham Rd, <br /> Patancheru Industrial Area, <br />{" "}
+                Indresham Rd, <br />{" "}
                 Patancheruvu, Hyderabad, <br /> Telangana 502319
               </Link>
             </p>

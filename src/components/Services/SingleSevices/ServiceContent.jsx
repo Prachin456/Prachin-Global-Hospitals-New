@@ -58,17 +58,16 @@ export default function ServiceContent() {
                   {s.diagnosticsDescription}
                 </p>
               )}
-              {s.diagnosticsDescription2 && (
-                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] mb-2">
-                  {s.diagnosticsDescription2}
-                </p>
-              )}
               {s.diagnosticssubtitle && (
                 <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] mb-2">
                   {s.diagnosticssubtitle}
                 </p>
               )}
-
+              {s.diagnosticsSubHeading && (
+                <h4 className="text-[#2f373e] text-[14px] 3xl:text-[15px] font-bold leading-relaxed mb-2">
+                  {s.diagnosticsSubHeading}
+                </h4>
+              )}
               {s.diagnostics && (
                 <div className="grid grid-cols-1 xl:grid-cols-2 gap-x-10  text-[#2f373e] text-[14px] 3xl:text-[15px]">
                   {s.diagnostics.map((item, i) => (
@@ -81,6 +80,11 @@ export default function ServiceContent() {
                     </div>
                   ))}
                 </div>
+              )}
+              {s.diagnosticsDescription2 && (
+                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] my-2">
+                  {s.diagnosticsDescription2}
+                </p>
               )}
             </div>
           )}
@@ -157,13 +161,10 @@ export default function ServiceContent() {
           {s.Majorconditions && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 font-manrope">
               {s.Majorconditions.map((item, i) => (
-                <div key={i} className="bg-[#c8dded] p-6 rounded-2xl">
+                <div key={i} className="bg-[#c8dded] px-6 py-2 rounded-2xl">
                   <h4 className=" text-[16px] md:text-[18px] font-bold mb-2">
                     {item.title}
                   </h4>
-                  <p className="text-[#555] text-[14px] 3xl:text-[15px]">
-                    {item.description}
-                  </p>
                 </div>
               ))}
             </div>
@@ -313,7 +314,9 @@ export default function ServiceContent() {
                   {s.technologiesTitle}
                 </h3>
               )}
-
+              <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed">
+                {s.technologiesSubTitle}
+              </p>
               {s.technologies && s.technologies.length > 0 && (
                 <div className="">
                   {s.technologies.map((item, i) => (
@@ -331,6 +334,11 @@ export default function ServiceContent() {
               {s.technologiesNote && (
                 <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed">
                   {s.technologiesNote}
+                </p>
+              )}
+              {s.technologiesNote2 && (
+                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed italic">
+                  {s.technologiesNote2}
                 </p>
               )}
             </div>
@@ -360,7 +368,7 @@ export default function ServiceContent() {
             </div>
           )}
           <div>
-            <h3 className="text-[16px] md:text-[18px] font-bold mb-2">
+            <h3 className="text-[16px] md:text-[18px] font-bold mb-2 italic">
               {s.QuotationTitle}
             </h3>
             {s.Quotationcontent && (

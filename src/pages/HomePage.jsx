@@ -1,4 +1,4 @@
-import { useLayoutEffect } from "react";
+
 import AboutSection from "../components/home/AboutSection";
 import HomeProcess from "../components/home/HomeProcess";
 import BookAppointment from "../components/home/BookAppointment";
@@ -12,9 +12,7 @@ import CountingValues from "../components/home/CountingValues";
 import BannerfinalCarousel from "../components/home/BannerfinalCarousel";
 
 export default function HomePage() {
-useLayoutEffect(() => {
-  window.scrollTo(0, 0);
-}, []);
+
   return (
     <div>
       <Reveal>

@@ -45,6 +45,7 @@ import Dialog from "@mui/material/Dialog";
 import DialogContent from "@mui/material/DialogContent";
 import Slide from "@mui/material/Slide";
 import NotFound from "./components/NotFound";
+// import CashlessPopup from "./pages/CashlessPopup";
 const Transition = React.forwardRef(function Transition(props, ref) {
   return <Slide direction="up" ref={ref} {...props} />;
 });
@@ -139,11 +140,12 @@ function App() {
 
   const services = SPECIALITIES;
   useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.2, // smoothness level
-      smooth: true,
-    });
+const lenis = new Lenis({
+  duration: 1.2,
+  smooth: true,
+});
 
+window.lenis = lenis;
     function raf(time) {
       lenis.raf(time);
       requestAnimationFrame(raf);
@@ -154,6 +156,7 @@ function App() {
   return (
     <>
       <ScrollToTop />
+      {/* <CashlessPopup/> */}
       <Header />
       {/* Spacer */}
       <div className="h-[180px] lg:h-[150px] xl:h-[120px]"></div>

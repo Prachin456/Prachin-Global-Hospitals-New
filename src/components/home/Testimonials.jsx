@@ -4,7 +4,7 @@ import Rating from "react-rating";
 import { FaStar } from "react-icons/fa";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
-import HappyFace from "../../assets/images/happy.jpg";
+import HappyFace from "../../assets/images/Google Reviews Logo-01.png";
 import profileIcon from '../../assets/images/person.png'
 import "swiper/css";
 import { Link } from "react-router-dom";
@@ -121,11 +121,11 @@ export default function Testimonials() {
             </div>
 
             {/* Right Image FULL */}
-            <div className="sm:w-[45%] h-[320px] sm:h-auto">
+            <div className="sm:w-[45%] h-[320px] sm:h-auto flex justify-center items-center bg-[#b9dffc7a] p-5">
               <img
                 src={HappyFace}
                 alt="Heller Keano"
-                className="w-full h-full object-cover"
+                className="w-auto h-auto "
               />
             </div>
           </div>
