@@ -8,7 +8,7 @@ const PatientServices = () => {
   const sharedprivateRoom = [
     "Pediatric ICU and NICU (Level III)",
     "Advanced Endoscopy & ERCP Suite",
-    "Specialized Gynecology Department (2 Labour Rooms, OT and Dedicated Gynecology ICU)",
+    "Specialized Gynaecology Department (2 Labour Rooms, OT and Dedicated Gynecology ICU)",
     "MICU, SICU, CCU with 70 beds each, ICU with isolation units",
     "Ambient Special Rooms and Suite Rooms",
     "ENT and Dental Clinics",

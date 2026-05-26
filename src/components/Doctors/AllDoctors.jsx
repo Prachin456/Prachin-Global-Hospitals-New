@@ -4,6 +4,9 @@ import RoundTheClock from "../For_Patients/RoundTheClock";
 import ArrowOutwardIcon from "@mui/icons-material/ArrowOutward";
 import { doctors } from "../../doctorsData/Doctors";
 const AllDoctors = () => {
+  const filterDoctor = doctors.filter(
+  (u) => ![17, 18].includes(u.id)
+);
   return (
     <div className="xl:max-w-[95%] 3xl:max-w-[85%] w-[95%] mx-auto my-10">
       <div className="md:px-10 px-5 relative overflow-hidden">
@@ -23,9 +26,9 @@ const AllDoctors = () => {
 
         {/* Doctors Grid */}
         <div className="grid 2xl:grid-cols-4 xl:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-4 mx-auto mt-10">
-          {doctors.map((value, index) => (
+          {filterDoctor.map((value, index) => (
             <Link
-              to={`/doctors-profile/${value.id}`}
+              to={`/doctors-profile/${value.slug}`}
               key={index}
               className="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#e5e7eb] flex items-center h-[200px] hover:shadow-md transition-all duration-300 relative"
             >

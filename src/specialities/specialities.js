@@ -176,7 +176,7 @@ import MOHIUDDIN from "../assets/images/Doctors/Dr.Mouiz.jpg";
 import SHAMILI from "../assets/images/Doctors/Dr.Shamili.jpg";
 import KALYAN from "../assets/images/Doctors/Dr.Kalyan.jpg";
 // import VAMSHI from "../assets/images/Doctor.jpg";
-import MANISHANKAR from "../assets/images/Doctor.jpg";
+// import MANISHANKAR from "../assets/images/Doctor.jpg";
 // import SINDHUJA from '../assets/images/Doctors/DR-Y-L-SINDHUJA.jpg';
 
 const SPECIALITIES = [
@@ -283,10 +283,10 @@ const SPECIALITIES = [
     banner: bannerNeurology,
     banner_m: bannerNeurology_m,
     sections: {
-      overview: `Prachin Global Hospitals is equipped to treat conditions affecting the Brain, Spinal Cord, Nerves, and muscles with precision and care. Our team of highly experienced Neuro Physicians and Neurosurgeons brings together international standards, vast clinical experience and patient-first ethics to deliver world-class neurological care.`,
+      overview: `Prachin Global Hospitals is equipped to treat conditions affecting the Brain, Spinal Cord, Nerves and Muscles with precision and care. Our team of highly experienced Neuro Physicians and Neurosurgeons brings together international standards, vast clinical experience and patient-first ethics to deliver world-class neurological care.`,
 
       diagnosticsTitle: "Advanced Neurology & Neurosurgery Care",
-      diagnosticsDescription: `We offer a comprehensive range of non-invasive, minimally invasive, and surgical treatments tailored to each patient’s condition. Our Neurology department infrastructure includes:`,
+      diagnosticsDescription: `We offer a comprehensive range of non-invasive, minimally invasive and surgical treatments tailored to each patient’s condition. Our Neurology department infrastructure includes:`,
       diagnosticsSubHeading: "Advanced Neuro Care Facilities",
       diagnostics: [
         "HEPA-filtered modular operation theatres ",
@@ -322,6 +322,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR E PAVAN KUMAR",
+         slug: "dr-e-pavan-kumar",
         dignity: "CONSULTANT NEUROSURGEON",
         degree: "MBBS, MS, MCh (NEURO SURGERY)",
         image: PAVAN,
@@ -329,6 +330,7 @@ const SPECIALITIES = [
       {
         id: 2,
         name: "DR SURESH BABU VALLEPU",
+           slug: "dr-suresh-babu-vallepu",
         dignity: "CONSULTANT NEURO PHYSICIAN",
         degree: "MBBS, MD (GENERAL MEDICINE), DM (NEUROLOGY)",
         image: Doctor1,
@@ -379,6 +381,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR E PAVAN KUMAR",
+         slug: "dr-e-pavan-kumar",
         dignity: "CONSULTANT NEUROSURGEON",
         degree: "MBBS, MS, MCh (NEURO SURGERY)",
         image: PAVAN,
@@ -419,7 +422,7 @@ const SPECIALITIES = [
       overview:
         "Prachin Global Hospitals is a trusted destination for advanced cancer care in Hyderabad. Facilitate with dedicated and well-equipped cancer care centre, the hospital is committed to delivering world-class oncology services that focus not only on treatment but also on prevention, early diagnosis, rehabilitation and long-term survivorship.",
       moreoverview:
-        "Our team of highly experienced cancer specialists—including Medical Oncologists, Surgical Oncologists—provides comprehensive and personalised cancer care. We firmly believe that treating cancer goes beyond medical intervention alone. Understanding the emotional, psychological, and social challenges faced by cancer patients and their families is central to our approach. Hence, we adopt a holistic care model that supports patients emotionally and mentally throughout their treatment journey. This integrated, multidisciplinary philosophy strengthens our commitment to excellence as leading cancer hospital in Hyderabad.",
+        "Our team of highly experienced cancer specialists—including Medical Oncologists, Surgical Oncologists—provides comprehensive and personalised cancer care. We firmly believe that treating cancer goes beyond medical intervention alone. Understanding the emotional, psychological  and social challenges faced by cancer patients and their families is central to our approach. Hence, we adopt a holistic care model that supports patients emotionally and mentally throughout their treatment journey. This integrated, multidisciplinary philosophy strengthens our commitment to excellence as leading cancer hospital in Hyderabad.",
       diagnosticsTitle:
         "Centre for Excellence in  Medical and Surgical Oncology",
       diagnosticsDescription: `The Department of Medical Oncology at Prachin Global Hospitals is equipped with modern day care Chemotherapy wards, oncology-trained nursing staff and an experienced doctors’ team. Cancer treatment planning is carried out through a multidisciplinary involving Medical Oncologists, Surgical Oncologists, Radiation Oncologists, Pathologists and Radiologists. This collaborative decision-making process ensures evidence-based, consensus-driven treatment plans that enhance treatment success.`,
@@ -429,7 +432,7 @@ const SPECIALITIES = [
       diagnostics: [
         "Outpatient Oncology Services",
         "Day Care and Inpatient Chemotherapy Units",
-        "A Specialised Paediatric Oncology Ward",
+        "A Specialised Pediatric Oncology Ward",
         "One of the Largest In-House Bone Marrow Transplantation Units",
         "Advanced Chemotherapy Delivery Using Chemo Ports",
         "AI-Assisted Diagnosis, Analysis, and Personalised Treatment Planning",
@@ -437,20 +440,21 @@ const SPECIALITIES = [
       proceduresTitle: "Specialised Oncology Services",
       proceduresDescription: `Prachin Global Hospitals is home to a distinguished panel of oncologists specialising in a wide range of cancer disciplines:`,
       procedures: [
-        "Head and Neck Oncology – Expert Diagnosis and Precision Treatment for Cancers Affecting the Oral Cavity, Throat, Larynx, and Surrounding Regions",
+        "Head and Neck Oncology – Expert Diagnosis and Precision Treatment for Cancers Affecting the Oral Cavity, Throat, Larynx and Surrounding Regions",
         "Thoracic Oncology – Advanced Care for Lung and Chest-Related Cancers Using Cutting-Edge Therapeutic Technologies",
-        "Orthopaedic Oncology – Comprehensive Management of Bone and Soft Tissue Tumours with Both Surgical and Advanced Non-Surgical Techniques",
+        "Orthopedic Oncology – Comprehensive Management of Bone and Soft Tissue Tumours with Both Surgical and Advanced Non-Surgical Techniques",
         "Gynaecological Oncology – Personalised and Compassionate Treatment for Cancers of the Female Reproductive System",
-        "Nephrological & Urological Oncology – Specialised Care for Kidney, Bladder, Prostate, and Other Urological Cancers to Ensure Complete Patient-Centred Treatment",
+        "Nephrological & Urological Oncology – Specialised Care for Kidney, Bladder, Prostate and Other Urological Cancers to Ensure Complete Patient-Centred Treatment",
       ],
       proceduresNote:
-        "Each specialty works in close collaboration to ensure accurate diagnosis, timely intervention, and optimal clinical outcomes.",
+        "Each specialty works in close collaboration to ensure accurate diagnosis, timely intervention and optimal clinical outcomes.",
       images: [Oncologyimage1, Oncologyimage2],
     },
     doctors: [
       {
         id: 1,
         name: "DR KALYAN VANGARA",
+          slug: "dr-kalyan-vangara",
         dignity: "CONSULTANT SURGICAL ONCOLOGIST",
         degree:
           "MBBS, MS, MCh (SURGICAL ONCOLOGY), FMAS, FIAGES (Robotics & Laparoscopic Surgery)",
@@ -490,7 +494,7 @@ const SPECIALITIES = [
     sections: {
       overview:
         "Prachin Global Hospitals is recognized as one of the best spine Hospitals in Hyderabad, offering comprehensive and evidence-based treatment for spinal disorders and injuries. Our expert team of Spine Surgeons and Orthopaedic spine specialists are highly experienced in advanced minimally invasive techniques, laser spine surgery and motion-preserving procedures to treat patients of all age groups.",
-      moreoverview: `The Department of Spine Surgery at Prachin Global Hospitals is equipped with high end Diagnostic and Surgical facilities, including high-resolution digital X-rays, CT scans, MRI, EMG, and Nerve Conduction Studies (NCS). We also offer advanced Robotic and Endoscopic Spine Surgery techniques to ensure precision, faster recovery, and minimal post-operative discomfort.`,
+      moreoverview: `The Department of Spine Surgery at Prachin Global Hospitals is equipped with high end Diagnostic and Surgical facilities, including high-resolution digital X-rays, CT scans, MRI, EMG and Nerve Conduction Studies (NCS). We also offer advanced Robotic and Endoscopic Spine Surgery techniques to ensure precision, faster recovery and minimal post-operative discomfort.`,
       diagnosticsTitle:
         "We provide specialized treatment for a wide range of spinal conditions, including:",
       diagnostics: [
@@ -507,7 +511,7 @@ const SPECIALITIES = [
         "Spinal Cord Tumors & Metastatic Spine Cancer",
       ],
       diagnosticsDescription2: `Our expert Spine Surgeons specialized in procedures such as Spinal Fusion, Laminectomy and Discectomy, delivering patient-centric care focused on Pain Relief, Spinal Stability, Mobility Restoration and improved quality of life. With a multidisciplinary approach and advanced rehabilitation services, Prachin Global Hospitals ensures optimal recovery and long-term spine health for every patient.`,
-      Quotationcontent: `At Prachin Global Hospitals, we combine advanced surgical expertise with compassionate care to restore mobility, relieve pain, and improve long-term neurological and spinal health.`,
+      Quotationcontent: `At Prachin Global Hospitals, we combine advanced surgical expertise with compassionate care to restore mobility, relieve pain and improve long-term neurological and spinal health.`,
       images: [Spineimage1, Spineimage2],
     },
     // doctors: [
@@ -634,7 +638,7 @@ const SPECIALITIES = [
     sections: {
       overview: `Prachin Global Hospitals offers advanced Surgical Gastroenterology services for disorders of the digestive system using minimally invasive and laparoscopic techniques.`,
 
-      moreoverview: `Our experienced surgical gastroenterologists provide comprehensive care for conditions affecting the esophagus, stomach, intestines, liver, pancreas, gallbladder, and colorectal region with a focus on precision, safety, and faster recovery.`,
+      moreoverview: `Our experienced surgical gastroenterologists provide comprehensive care for conditions affecting the esophagus, stomach, intestines, liver, pancreas, gallbladder and colorectal region with a focus on precision, safety and faster recovery.`,
 
       proceduresTitle: "Specialized Surgical Services",
       procedures: [
@@ -655,7 +659,7 @@ const SPECIALITIES = [
         "Shorter hospital stays ",
         "Faster recovery & better outcomes   ",
       ],
-      Quotationcontent: `At Prachin Global Hospitals, we combine surgical expertise with compassionate care to deliver safe, effective, and patient-centric treatment for digestive disorders.`,
+      Quotationcontent: `At Prachin Global Hospitals, we combine surgical expertise with compassionate care to deliver safe, effective and patient-centric treatment for digestive disorders.`,
       images: [surgicalGastroenterologyimage1, surgicalGastroenterologyimage2],
     },
     doctors: [
@@ -666,13 +670,14 @@ const SPECIALITIES = [
       //   degree: "MBBS, MD (GENERAL MEDICINE), DM (GASTROENTEROLOGY)",
       //   image: Doctor1,
       // },
-      {
-        id: 2,
-        name: "DR AMULYA ",
-        dignity: "CONSULTANT CLINICAL NUTRITIONIST",
-        degree: "BACHELORS IN CLINICAL NUTRITION & DIETETICS",
-        image: AMULYA,
-      },
+      // {
+      //   id: 2,
+      //   name: "DR AMULYA ",
+      //    slug: "dr-amulya",
+      //   dignity: "CONSULTANT CLINICAL NUTRITIONIST",
+      //   degree: "BACHELORS IN CLINICAL NUTRITION & DIETETICS",
+      //   image: AMULYA,
+      // },
       // {
       //   id: 3,
       //   name: "Dr. Kiran Kumar",
@@ -698,7 +703,7 @@ const SPECIALITIES = [
     banner: bannerOrthopedics,
     banner_m: bannerOrthopedics_m,
     sections: {
-      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopaedic Hospitals in Telangana, our Orthopaedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Heap Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision, and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Paediatric Orthopedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
+      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopedic Hospitals in Telangana, our Orthepedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Heap Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Pediatric Orthopedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
       proceduresTitle: "Advanced Orthopedic Care",
       procedures: [
         "Robotic Knee & Hip Replacement ",
@@ -716,13 +721,14 @@ const SPECIALITIES = [
         "Dedicated physiotherapy & rehabilitation support  ",
       ],
       QuotationTitle: `Move Better. Live Better.`,
-      Quotationcontent: `At Prachin Global Hospitals, we combine advanced orthopedic expertise with compassionate care to restore mobility, reduce pain, and improve quality of life.`,
+      Quotationcontent: `At Prachin Global Hospitals, we combine advanced orthopedic expertise with compassionate care to restore mobility, reduce pain and improve quality of life.`,
       images: [Orthopedicsimage1, Orthopedicsimage2],
     },
     doctors: [
       {
         id: 1,
         name: "DR CHETAN NARRA ",
+        slug: "dr-chetan-narra",
         dignity:
           "CONSULTANT ORTHOPEDICS & JOINT REPLACEMENT AND PAEDIATRICS ORTHOPEDIC SURGEON",
         degree: "MBBS, MS (ORTHO), FELLOW IN JOINT REPLACEMENT (FIJR) ",
@@ -731,6 +737,7 @@ const SPECIALITIES = [
       {
         id: 2,
         name: "DR RAMESH CHANDRA VADAPALLI ",
+         slug: "dr-ramesh-chandra-vadapalli",
         dignity:
           "SENIOR CONSULTANT JOINT REPLACEMENT, ARTHROSCOPY & SPORTS MEDICINE SURGEON",
         degree:
@@ -762,7 +769,7 @@ const SPECIALITIES = [
     banner: bannerArthroscopy,
     banner_m: bannerArthroscopy_m,
     sections: {
-      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopaedic Hospitals in Telangana, our Orthopaedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Hepa Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision, and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Paediatric Orthopedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
+      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopedic Hospitals in Telangana, our Orthopedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Hepa Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Pediatric Orthopedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
       proceduresTitle: "Arthroscopy – Minimally Invasive Joint Care",
       proceduresDescription: `Advanced keyhole procedures for:`,
       procedures: [
@@ -772,7 +779,7 @@ const SPECIALITIES = [
         "Ankle and hip arthroscopy",
         "Sports-related cartilage injury treatment ",
       ],
-      proceduresNote: `Benefits include minimal pain, faster recovery, smaller incisions, and shorter hospital stay.`,
+      proceduresNote: `Benefits include minimal pain, faster recovery, smaller incisions and shorter hospital stay.`,
       extraSectionTitle: "Arthroplasty – Advanced Joint Replacement",
       extraSectionContent: `We provide advanced joint replacement solutions including:`,
       // ✅ Converted to array for easy mapping
@@ -792,13 +799,14 @@ const SPECIALITIES = [
         "Personalized rehabilitation programs",
       ],
       technologiesTitle: "Pediatric Orthopedics",
-      technologiesNote: `Specialized orthopedic care for children with bone, joint, spine, and developmental disorders using child-focused treatment approaches.`,
+      technologiesNote: `Specialized orthopedic care for children with bone, joint, spine and developmental disorders using child-focused treatment approaches.`,
       images: [arthroscopyimage1, arthroscopyimage2],
     },
     doctors: [
       {
         id: 1,
         name: "DR RAMESH CHANDRA VADAPALLI ",
+         slug: "dr-ramesh-chandra-vadapalli",
         dignity:
           "SENIOR CONSULTANT JOINT REPLACEMENT, ARTHROSCOPY & SPORTS MEDICINE SURGEON",
         degree:
@@ -808,6 +816,7 @@ const SPECIALITIES = [
       {
         id: 2,
         name: "DR CHETAN NARRA",
+        slug: "dr-chetan-narra",
         dignity:
           "CONSULTANT ORTHOPEDICS & JOINT REPLACEMENT AND PAEDIATRICS ORTHOPEDIC SURGEON",
         degree: "MBBS, MS (ORTHO), FELLOW IN JOINT REPLACEMENT (FIJR)",
@@ -838,7 +847,7 @@ const SPECIALITIES = [
     banner: bannerUrology,
     banner_m: bannerUrology_m,
     sections: {
-      overview: `Prachin Global Hospitals offers comprehensive Urology, Andrology, and Pediatric Urology services with advanced technology, minimally invasive procedures, and expert specialist care.`,
+      overview: `Prachin Global Hospitals offers comprehensive Urology, Andrology and Pediatric Urology services with advanced technology, minimally invasive procedures and expert specialist care.`,
       moreoverview: `We specialize in a wide range of services, including Stone Disease treatments (Laser Technology, ESWL, PCNL, URSL, CLP, PCCL), BPH treatment (minimally invasive techniques), Reconstructive Procedures (Ureter Re-implantation, Hypospadias Repair, Orchiopexy), Female Urology solutions (VVF repair, stress incontinence surgery, tubal recanalization), Stricture Urethra treatments (Optical Urethrotomy, Urethroplasty), Andrology services (male infertility evaluation, management, epididymal aspiration, testicular biopsy) and Erectile Dysfunction Management (Rigiscan assessment, vacuum therapy) As a leading Urology Hospital we are dedicated to delivering exceptional results across all our specialized services.`,
       proceduresTitle: "Advanced Urology Services",
       procedures: [
@@ -863,8 +872,8 @@ const SPECIALITIES = [
         "TVT & TOT Procedures for Urinary Incontinence ",
       ],
       technologiesTitle: "Pediatric Urology",
-      technologiesNote: `Specialized care for children with urinary and genital conditions, congenital abnormalities, infections, and structural disorders through coordinated pediatric care.`,
-      Quotationcontent: `We combine advanced urological expertise with compassionate care to deliver safe, effective, and ethical treatment for patients of all age groups.`,
+      technologiesNote: `Specialized care for children with urinary and genital conditions, congenital abnormalities, infections and structural disorders through coordinated pediatric care.`,
+      Quotationcontent: `We combine advanced urological expertise with compassionate care to deliver safe, effective and ethical treatment for patients of all age groups.`,
     },
     // doctors: [
     //   {
@@ -908,7 +917,7 @@ const SPECIALITIES = [
     banner_m: bannerPulmonology_m,
     sections: {
       overview:
-        "The Department of Pulmonology at Prachin Global Hospitals offers comprehensive, evidence-based respiratory care, respiratory critical care, interventional pulmonology, and sleep medicine services for adults and children. Led by experienced specialists including Dr. Anusha Kantheti, our team focuses on accurate diagnosis, advanced treatment, and long-term respiratory wellness.",
+        "The Department of Pulmonology at Prachin Global Hospitals offers comprehensive, evidence-based respiratory care, respiratory critical care, interventional pulmonology and sleep medicine services for adults and children. Led by experienced specialists including Dr. Anusha Kantheti, our team focuses on accurate diagnosis, advanced treatment and long-term respiratory wellness.",
       diagnosticsMainTitle: `Key Services & Treatments`,
       diagnosticsTitle: "Comprehensive Services provide advanced treatment for",
       diagnostics: [
@@ -970,6 +979,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR ANUSHA KANTHETI",
+         slug: "dr-anusha-kantheti",
         dignity: "CONSULTANT PULMONOLOGIST & SOMNOLOGIST",
         degree:
           "MBBS (GOLD MEDAL), DNB RESPIRATORY MEDICINE, CERTIFIED SLEEP MEDICINE SPECIALIST, FID (UK) ",
@@ -1008,8 +1018,8 @@ const SPECIALITIES = [
     banner: bannersports,
     banner_m: bannersports_m,
     sections: {
-      overview: `The Sports Medicine Department at Prachin Global Hospitals is dedicated to the prevention, diagnosis, treatment, and rehabilitation of sports-related injuries and musculoskeletal conditions. Our expert team provides specialized care for athletes, fitness enthusiasts, and individuals suffering from joint, muscle, ligament, tendon, and bone injuries. With advanced medical technology and personalized treatment plans, we help patients recover safely and return to their active lifestyles with confidence.`,
-      moreoverview: `The department offers comprehensive services including sports injury management, ligament reconstruction, arthroscopy, fracture care, joint pain treatment, physiotherapy, rehabilitation programs, muscle strengthening, posture correction, and performance enhancement guidance. We specialize in treating conditions such as ACL tears, meniscus injuries, tennis elbow, shoulder dislocations, ankle sprains, muscle strains, and overuse injuries.`,
+      overview: `The Sports Medicine Department at Prachin Global Hospitals is dedicated to the prevention, diagnosis, treatment and rehabilitation of sports-related injuries and musculoskeletal conditions. Our expert team provides specialized care for athletes, fitness enthusiasts and individuals suffering from joint, muscle, ligament, tendon and bone injuries. With advanced medical technology and personalized treatment plans, we help patients recover safely and return to their active lifestyles with confidence.`,
+      moreoverview: `The department offers comprehensive services including sports injury management, ligament reconstruction, arthroscopy, fracture care, joint pain treatment, physiotherapy, rehabilitation programs, muscle strengthening, posture correction and performance enhancement guidance. We specialize in treating conditions such as ACL tears, meniscus injuries, tennis elbow, shoulder dislocations, ankle sprains, muscle strains and overuse injuries.`,
 
       whychoosetitle: "Why Choose Us",
       whychoosepoints: [
@@ -1024,6 +1034,7 @@ const SPECIALITIES = [
         {
         id: 1,
         name: "DR RAMESH CHANDRA VADAPALLI ",
+         slug: "dr-ramesh-chandra-vadapalli",
         dignity:
           "SENIOR CONSULTANT JOINT REPLACEMENT, ARTHROSCOPY & SPORTS MEDICINE SURGEON",
         degree:
@@ -1062,7 +1073,7 @@ const SPECIALITIES = [
     banner: bannerVascular,
     banner_m: bannerVascular_m,
     sections: {
-      overview: `Prachin Global Hospitals is a leading centre for Vascular & Endovascular Surgery in Telangana, offering advanced care for diseases affecting arteries, veins, and the lymphatic system.`,
+      overview: `Prachin Global Hospitals is a leading centre for Vascular & Endovascular Surgery in Telangana, offering advanced care for diseases affecting arteries, veins and the lymphatic system.`,
       moreoverview: `Our expert vascular surgeons provide comprehensive, evidence-based treatment for both routine and complex vascular conditions, including limb-saving emergency care.`,
       proceduresTitle: "Conditions We Treat",
       procedures: [
@@ -1135,7 +1146,7 @@ const SPECIALITIES = [
 
       diagnosticsTitle: "Advanced Nephrology Care ",
       diagnosticsDescription:
-        "WWe combine clinical expertise with cutting-edge technology to deliver seamless Renal Care. Our Nephrology Units are equipped with next-generation Dialysis Systems, Renal Imaging and critical-care facilities for continuous kidney monitoring.",
+        "We combine clinical expertise with cutting-edge technology to deliver seamless Renal Care. Our Nephrology Units are equipped with next-generation Dialysis Systems, Renal Imaging and critical-care facilities for continuous kidney monitoring.",
       diagnosticssubtitle: `We deliver modern renal care using advanced systems and critical care support:`,
       diagnostics: [
         "Hemodiafiltration (HDF) for Enhanced Toxin Removal",
@@ -1170,6 +1181,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR RANGANATH",
+         slug: "dr-ranganath",
         dignity: "CONSULTANT NEPHROLOGIST",
         degree: "MBBS, MD, DM (NEPHROLOGY)",
         image: Doctor1,
@@ -1206,7 +1218,7 @@ const SPECIALITIES = [
     shortdesc:
       "Rheumatic diseases are conditions that affect the joints, tendons, ligaments, bones and muscles.",
     sections: {
-      overview: `Prachin Global Hospitals provides advanced Rheumatology care for disorders affecting joints, muscles, bones, ligaments, and connective tissues. Our expert rheumatologists deliver accurate diagnosis and evidence-based treatment focused on pain relief, improved mobility, and long-term disease control.`,
+      overview: `Prachin Global Hospitals provides advanced Rheumatology care for disorders affecting joints, muscles, bones, ligaments and connective tissues. Our expert rheumatologists deliver accurate diagnosis and evidence-based treatment focused on pain relief, improved mobility and long-term disease control.`,
       proceduresTitle: "Common Symptoms",
       procedures: [
         "Joint Pain and Swelling",
@@ -1259,6 +1271,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR RAMKRISHNA PURAMWAR",
+        slug: "dr-ramkrishna-puramwar",
         dignity: "CONSULTANT GENERAL MEDICINE & RHEUMATOLOGIST",
         degree: "MBBS, MD (GENERAL MEDICINE), FELLOWSHIP IN RHEUMATOLOGY",
         image: RAMKRISHNA,
@@ -1296,7 +1309,7 @@ const SPECIALITIES = [
     banner_m: bannerENT_m,
     sections: {
       overview:
-        "Prachin Global Hospitals offers comprehensive ENT (Ear, Nose & Throat) care with advanced diagnostic and surgical expertise, including complex Head & Neck, Skull Base, Pediatric ENT, and Facial Trauma procedures.",
+        "Prachin Global Hospitals offers comprehensive ENT (Ear, Nose & Throat) care with advanced diagnostic and surgical expertise, including complex Head & Neck, Skull Base, Pediatric ENT and Facial Trauma procedures.",
       moreoverview:
         "Our experienced ENT specialists provide precise, patient-centric treatment using advanced endoscopic and minimally invasive techniques for both routine and complex conditions.",
       diagnosticsTitle: "ENT Services We Offer",
@@ -1328,12 +1341,13 @@ const SPECIALITIES = [
         "Head & neck injury reconstruction",
         "Comprehensive trauma & emergency ENT support",
       ],
-      Quotationcontent: `At Prachin Global Hospitals, we combine advanced ENT expertise with cutting-edge skull base surgery techniques to deliver safe, effective, and comprehensive care.`,
+      Quotationcontent: `At Prachin Global Hospitals, we combine advanced ENT expertise with cutting-edge skull base surgery techniques to deliver safe, effective and comprehensive care.`,
     },
     doctors: [
       {
         id: 1,
         name: "DR PURVA ARTHAM",
+         slug: "dr-purva-artham",
         dignity: "CONSULTANT ENT, HEAD & NECK, SKULL BASE SURGEON",
         degree: "MBBS, MS (ENT), SKULL BASE SURGERY (MALAYSIA)",
         image: PURVA,
@@ -1384,24 +1398,26 @@ const SPECIALITIES = [
         "Coordination with super-specialty departments ",
       ],
       QuotationTitle: `Complete Medical Care You Can Trust`,
-      Quotationcontent: `At Prachin Global Hospitals, we ensure reliable, comprehensive, and continuous medical care to support better health outcomes at every stage of life.`,
+      Quotationcontent: `At Prachin Global Hospitals, we ensure reliable, comprehensive and continuous medical care to support better health outcomes at every stage of life.`,
       images: [Generalimage1, generalimage2],
     },
     doctors: [
       {
         id: 1,
         name: "DR RAMKRISHNA PURAMWAR",
+        slug: "dr-ramkrishna-puramwar",
         dignity: "CONSULTANT GENERAL MEDICINE & RHEUMATOLOGIST",
         degree: "MBBS, MD (GENERAL MEDICINE), FELLOWSHIP IN RHEUMATOLOGY",
         image: RAMKRISHNA,
       },
-       {
-        id: 2,
-        name: "DR SURESH BABU VALLEPU",
-        dignity: "CONSULTANT NEURO PHYSICIAN",
-        degree: "MBBS, MD (GENERAL MEDICINE), DM (NEUROLOGY)",
-        image: Doctor1,
-      },
+      //  {
+      //   id: 2,
+      //   name: "DR SURESH BABU VALLEPU",
+      //      slug: "dr-suresh-babu-vallepu",
+      //   dignity: "CONSULTANT NEURO PHYSICIAN",
+      //   degree: "MBBS, MD (GENERAL MEDICINE), DM (NEUROLOGY)",
+      //   image: Doctor1,
+      // },
       // {
       //   id: 3,
       //   name: "Dr. Kiran Kumar",
@@ -1428,7 +1444,7 @@ const SPECIALITIES = [
     banner_m: bannerLaparoscopy_m,
     sections: {
       overview:
-        "Prachin Global Hospitals offers advanced General and Laparoscopic Surgical care using minimally invasive and conventional techniques. Our expert surgeons focus on precision, safety, faster recovery, and minimal pain, supported by close clinical monitoring and dedicated nursing care.",
+        "Prachin Global Hospitals offers advanced General and Laparoscopic Surgical care using minimally invasive and conventional techniques. Our expert surgeons focus on precision, safety, faster recovery and minimal pain, supported by close clinical monitoring and dedicated nursing care.",
       diagnosticsMainTitle: `Key Surgical Services`,
       diagnosticsTitle: "Laparoscopic (Minimally Invasive) Surgeries)",
       diagnostics: [
@@ -1458,6 +1474,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR E DEBARAJU REDDY",
+        slug: "dr-e-debaraju-reddy",
         dignity:
           "CONSULTANT GENERAL & LAPAROSCOPIC SURGEON AND CHIEF MEDICAL SUPERITENDENT",
         degree: "MBBS, AFIH, DNB, FMAS, Dip. MAS, FALS, MBA, GMHE (IIM-B)",
@@ -1466,6 +1483,7 @@ const SPECIALITIES = [
       {
         id: 2,
         name: "DR SYAM BABU KATURI",
+        slug: "dr-syam-babu-katuri",
         dignity: "CONSULTANT GENERAL, LAPAROSCOPIC & LASER SURGEON",
         degree:
           "MBBS, MS (GENERAL SURGERY), FELLOW IN MINIMAL ACCESS SURGERY (FMAS)",
@@ -1492,22 +1510,22 @@ const SPECIALITIES = [
     title: "Obstetrics & Gynaecology",
     icon: obstetricsIcon,
     shortdesc:
-      "Obstetrics & Gynecology Department provides advanced care for women’s health and pregnancy.",
+      "Obstetrics & Gynaecology Department provides advanced care for women’s health and pregnancy.",
     banner: bannerObstetrics,
     banner_m: bannerObstetrics_m,
     sections: {
-      overview: `Our Obstetrics and Gynecology Department is equipped dedicated Department with advanced Technology, including Ultrasound Machines and monitoring equipment. This allows us to provide accurate diagnosis and exceptional care throughout pregnancy and beyond. Our team of expert Obstetricians and Gynecologists committed to women’s health and well-being with a wealth of knowledge and a compassionate approach providing comprehensive care that addresses a wide range of women’s health concerns.`,
+      overview: `Our Obstetrics and Gynaecology Department is equipped dedicated Department with advanced Technology, including Ultrasound Machines and monitoring equipment. This allows us to provide accurate diagnosis and exceptional care throughout pregnancy and beyond. Our team of expert Obstetricians and Gynaecologists committed to women’s health and well-being with a wealth of knowledge and a compassionate approach providing comprehensive care that addresses a wide range of women’s health concerns.`,
 
-      moreoverview: `Our team of Obstetrics and Gynecology dedicate to comprehensive women’s healthcare, from routine check-ups to expert maternity care with Trust. Our specialists provide personalized prenatal and postnatal care, ensuring a safe and joyful journey into motherhood and compassionate care tailored to your unique needs.`,
+      moreoverview: `Our team of Obstetrics and Gynaecology dedicate to comprehensive women’s healthcare, from routine check-ups to expert maternity care with trust. Our specialists provide personalized prenatal and postnatal care, ensuring a safe and joyful journey into motherhood and compassionate care tailored to your unique needs.`,
       diagnosticsTitle: "Our Women’s Care Services",
       diagnostics: [
-        "Routine Gynecological Check-Ups",
+        "Routine Gynaecological Check-Ups",
         "Prenatal & Postnatal Care",
         "Normal & High-Risk Pregnancy Management",
         "Painless (Epidural) Delivery Options",
         "Infertility Evaluation & Care",
         "Menstrual & Hormonal Disorder Management",
-        "Gynecological Surgeries (Minimally Invasive & Robotic)",
+        "Gynaecological Surgeries (Minimally Invasive & Robotic)",
       ],
       proceduresTitle: "Advanced Maternal & Neonatal Care",
       procedures: [
@@ -1519,9 +1537,9 @@ const SPECIALITIES = [
         "24/7 Emergency Obstetric & Neonatal Support",
       ],
       extraSectionTitle: "High-Risk Pregnancy & Delivery Care",
-      extraSectionContent: `Our expert team specializes in managing high-risk pregnancies with continuous monitoring, advanced diagnostics, and individualized care plans to ensure safe outcomes for both mother and baby.`,
+      extraSectionContent: `Our expert team specializes in managing high-risk pregnancies with continuous monitoring, advanced diagnostics and individualized care plans to ensure safe outcomes for both mother and baby.`,
       technologiesTitle: `Personalized Maternity Care`,
-      technologiesNote: `We create a customised birth plan for every mother, ensuring comfort, safety, and emotional support throughout pregnancy, labour, and delivery. Our team is committed to making your journey into motherhood safe, smooth, and joyful.`,
+      technologiesNote: `We create a customised birth plan for every mother, ensuring comfort, safety and emotional support throughout pregnancy, labour and delivery. Our team is committed to making your journey into motherhood safe, smooth and joyful.`,
       QuotationTitle: `Care You Can Trust for Mother & Child`,
       Quotationcontent: `At Prachin Global Hospitals, we combine advanced medical care with compassion to ensure safe motherhood and healthy beginnings for every newborn.`,
       images: [gynecologyimage1, gynecologyimage2],
@@ -1530,6 +1548,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR AMULYA ",
+         slug: "dr-amulya",
         dignity: "CONSULTANT CLINICAL NUTRITIONIST",
         degree: "BACHELORS IN CLINICAL NUTRITION & DIETETICS",
         image: AMULYA,
@@ -1537,6 +1556,7 @@ const SPECIALITIES = [
       {
         id: 2,
         name: "DR BINDU BHARGAVI CH",
+         slug: "dr-bindu-bhargavi-ch",
         dignity:
           "CONSULTANT OBSTETRICIAN & GYNEACOLOGIST AND LAPAROSCOPIC SURGEON",
         degree: "MMBBS, DGO, DNB, FMAS, DMAS, FRM",
@@ -1545,7 +1565,8 @@ const SPECIALITIES = [
       {
         id: 3,
         name: "DR GADDAM SHAMILI",
-        dignity: "CONSULTANT OBSTETRICIAN & GYNECOLOGIST",
+        slug: "dr-gaddam-shamili",
+        dignity: "CONSULTANT OBSTETRICIAN & GYNAECOLOGIST",
         degree: "MS (OBG), MRCOG - INFERTILITY",
         image: SHAMILI,
       },
@@ -1567,7 +1588,7 @@ const SPECIALITIES = [
     banner: bannerPediatrics,
     banner_m: bannerPediatrics_m,
     sections: {
-      overview: `Prachin Global Hospitals provides comprehensive Pediatric and Neonatal care for infants, children and adolescents with a focus on growth, development, prevention, and advanced medical treatment.`,
+      overview: `Prachin Global Hospitals provides comprehensive Pediatric and Neonatal care for infants, children and adolescents with a focus on growth, development, prevention and advanced medical treatment.`,
       moreoverview: `Our experienced pediatricians and neonatologists deliver compassionate, evidence-based care from birth through adolescence.`,
       diagnosticsTitle: "Pediatric Care Services",
       diagnostics: [
@@ -1588,7 +1609,7 @@ const SPECIALITIES = [
         "Phototherapy for Neonatal Jaundice",
         "Critical Newborn Monitoring & Emergency Care",
       ],
-      proceduresNote: `We strongly support families through every stage of newborn care with emotional guidance, clear communication, and continuous support during NICU stay and recovery.`,
+      proceduresNote: `We strongly support families through every stage of newborn care with emotional guidance, clear communication and continuous support during NICU stay and recovery.`,
       Quotationcontent: `At Prachin Global Hospitals, we combine advanced neonatal science with compassionate pediatric care to ensure every child gets the healthiest start in life.`,
       images: [pediatricsimage1, pediatricsimage2],
     },
@@ -1596,6 +1617,7 @@ const SPECIALITIES = [
       {
         id: 1,
         name: "DR SUNEEL KUMAR KOMMINENI",
+        slug: "dr-suneel-kumar-kommineni",
         dignity: "CONSULTANT PEDIATRICIAN & NEONATOLOGIST",
         degree: "MBBS, MD (PEDIATRICS), FELLOWSHIP IN NEONATOLOGY ",
         image: SUNEEL,
@@ -1633,11 +1655,11 @@ const SPECIALITIES = [
     banner: bannerpediatricsurgery,
     banner_m: bannerpediatricsurgery_m,
     sections: {
-      overview: `The Pediatric Surgery Department at Prachin Global Hospitals is dedicated to providing specialized surgical care for newborns, infants, children and adolescents with compassion, precision, and advanced medical expertise. Our department offers comprehensive evaluation, diagnosis and treatment for a wide range of pediatric surgical conditions, ensuring the highest standards of safety and care for every child.`,
-      moreoverview: `We provide treatment for congenital anomalies, neonatal surgical conditions, gastrointestinal disorders, hernias, appendicitis, urological conditions, trauma care, pediatric tumors, and minimally invasive laparoscopic surgeries. Our experienced pediatric surgeons work closely with pediatricians, anesthesiologists, intensivists, and nursing teams to ensure complete and coordinated care throughout the treatment process.`,
+      overview: `The Pediatric Surgery Department at Prachin Global Hospitals is dedicated to providing specialized surgical care for newborns, infants, children and adolescents with compassion, precision and advanced medical expertise. Our department offers comprehensive evaluation, diagnosis and treatment for a wide range of pediatric surgical conditions, ensuring the highest standards of safety and care for every child.`,
+      moreoverview: `We provide treatment for congenital anomalies, neonatal surgical conditions, gastrointestinal disorders, hernias, appendicitis, urological conditions, trauma care, pediatric tumors and minimally invasive laparoscopic surgeries. Our experienced pediatric surgeons work closely with pediatricians, anesthesiologists, intensivists and nursing teams to ensure complete and coordinated care throughout the treatment process.`,
       whychoosetitle: "Why Choose Us",
       whychoosepoints: [
-        "Specialized Surgical Care for Newborns, Infants, Children, and Adolescents",
+        "Specialized Surgical Care for Newborns, Infants, Children and Adolescents",
         "Treatment for Congenital and Birth-Related Abnormalities",
         "Pediatric Laparoscopic and Minimally Invasive Surgeries",
       ],
@@ -1680,16 +1702,16 @@ const SPECIALITIES = [
     category: "core",
     icon: pediorthoIcon,
     shortdesc:
-      "Specialized orthopedic care for children with bone, joint, spine, and growth-related conditions.",
+      "Specialized orthopedic care for children with bone, joint, spine and growth-related conditions.",
     banner: bannerPediatricortho,
     banner_m: bannerPediatricortho_m,
     sections: {
-      overview: `The Pediatric Orthopedics Department at Prachin Global Hospitals specializes in the diagnosis, treatment, and management of bone, joint, muscle, and spine conditions in children from infancy through adolescence. Our expert pediatric orthopedic specialists provide comprehensive care for congenital disorders, developmental abnormalities, sports injuries, fractures, deformities, and trauma-related conditions with a child-centered and compassionate approach.`,
-      moreoverview: `The department offers advanced treatment for conditions such as clubfoot, scoliosis, hip disorders, limb deformities, cerebral palsy-related orthopedic issues, fractures, growth plate injuries, and pediatric sports injuries. We focus on accurate diagnosis and personalized treatment plans to ensure proper growth, mobility, and long-term musculoskeletal health for every child.`,
+      overview: `The Pediatric Orthopedics Department at Prachin Global Hospitals specializes in the diagnosis, treatment and management of bone, joint, muscle and spine conditions in children from infancy through adolescence. Our expert pediatric orthopedic specialists provide comprehensive care for congenital disorders, developmental abnormalities, sports injuries, fractures, deformities and trauma-related conditions with a child-centered and compassionate approach.`,
+      moreoverview: `The department offers advanced treatment for conditions such as clubfoot, scoliosis, hip disorders, limb deformities, cerebral palsy-related orthopedic issues, fractures, growth plate injuries and pediatric sports injuries. We focus on accurate diagnosis and personalized treatment plans to ensure proper growth, mobility and long-term musculoskeletal health for every child.`,
       whychoosetitle: "Why Choose Us",
       whychoosepoints: [
         "Experienced Pediatric Orthopedic Specialists",
-        "Advanced Treatment for Bone, Joint, and Spine Disorders in Children",
+        "Advanced Treatment for Bone, Joint and Spine Disorders in Children",
         "Child-Friendly and Compassionate Healthcare Environment",
         "Specialized Care for Congenital and Developmental Conditions",
       ],
@@ -1736,18 +1758,18 @@ const SPECIALITIES = [
     banner_m: bannerDental_m,
     sections: {
       overview:
-        "Prachin Global Hospitals offers comprehensive Dental, Maxillofacial, and Reconstructive Surgery services with advanced technology, precision care, and personalized treatment for patients of all ages.",
+        "Prachin Global Hospitals offers comprehensive Dental, Maxillofacial and Reconstructive Surgery services with advanced technology, precision care and personalized treatment for patients of all ages.",
       moreoverview:
-        "Our expert team provides complete oral, jaw, facial, and reconstructive care under one roof.",
-      diagnosticsTitle: "Dental Services",
-      diagnostics: [
-        "General & Preventive Dental Care",
-        "Root Canal Treatment (RCT)",
-        "Gum Disease (Periodontal) Treatment",
-        "Dental Implants & Prosthetics",
-        "Orthodontics (Braces & Aligners)",
-        "Cosmetic & Aesthetic Dentistry",
-      ],
+        "Our expert team provides complete oral, jaw, facial and reconstructive care under one roof.",
+      // diagnosticsTitle: "Dental Services",
+      // diagnostics: [
+      //   "General & Preventive Dental Care",
+      //   "Root Canal Treatment (RCT)",
+      //   "Gum Disease (Periodontal) Treatment",
+      //   "Dental Implants & Prosthetics",
+      //   "Orthodontics (Braces & Aligners)",
+      //   "Cosmetic & Aesthetic Dentistry",
+      // ],
       proceduresTitle: "Maxillofacial & Reconstructive Surgery",
       procedures: [
         "Facial Trauma & Fracture Management",
@@ -1760,13 +1782,14 @@ const SPECIALITIES = [
         "Feminization Surgeries",
         "Complex Oral & Jaw Reconstruction",
       ],
-      Quotationcontent: `At Prachin Global Hospitals, we combine clinical expertise with reconstructive precision to restore function, aesthetics, and confidence.`,
+      Quotationcontent: `At Prachin Global Hospitals, we combine clinical expertise with reconstructive precision to restore function, aesthetics and confidence.`,
       images: [Dentalimage1, Dentalimage2],
     },
     doctors: [
       {
         id: 1,
         name: "DR AVINASH BASWARAJU",
+        slug: "dr-avinash-baswaraju",
         dignity: "CONSULTANT MAXILLO FACIAL & FACE RECONSTRUCTIVE SURGEON",
         degree: "MDS, MPH (AUS), FELLOWSHIP IN FACE RECONSTRUCTIVE SURGERY ",
         image: AVINASH,
@@ -1774,6 +1797,7 @@ const SPECIALITIES = [
       {
         id: 2,
         name: "DR SAMANVITHA S",
+         slug: "dr-samanvitha-s",
         dignity: "CONSULTANT DENTAL SURGEON",
         degree: "BDS, MDS",
         image: Doctor1,
@@ -1804,7 +1828,7 @@ const SPECIALITIES = [
     banner: bannerdental,
     banner_m: bannerdental_m,
     sections: {
-      overview: `The Dental Super Specialty Department at Prachin Global Hospitals is dedicated to providing advanced, comprehensive, and patient centered dental care under one roof. Equipped with modern technology and a team of experienced dental specialists, the department offers a wide range of treatments for patients of all age groups. Our services include preventive dentistry, cosmetic dentistry, dental implants, root canal treatments, crowns and bridges, orthodontics including braces and aligners, pediatric dental care, gum disease treatment, wisdom tooth extraction, oral and maxillofacial surgeries, and complete smile makeovers.`,
+      overview: `The Dental Super Specialty Department at Prachin Global Hospitals is dedicated to providing advanced, comprehensive and patient centered dental care under one roof. Equipped with modern technology and a team of experienced dental specialists, the department offers a wide range of treatments for patients of all age groups. Our services include preventive dentistry, cosmetic dentistry, dental implants, root canal treatments, crowns and bridges, orthodontics including braces and aligners, pediatric dental care, gum disease treatment, wisdom tooth extraction, oral and maxillofacial surgeries and complete smile makeovers.`,
       diagnosticsTitle: "Dental Services",
       diagnostics: [
         "General & Preventive Dental Care",
@@ -1835,6 +1859,7 @@ const SPECIALITIES = [
       {
         id: 2,
         name: "DR SAMANVITHA S",
+         slug: "dr-samanvitha-s",
         dignity: "CONSULTANT DENTAL SURGEON",
         degree: "BDS, MDS",
         image: SAMANVITHA,
@@ -1864,7 +1889,7 @@ const SPECIALITIES = [
     banner: bannerPlastic,
     banner_m: bannerPlastic_m,
     sections: {
-      overview: `Prachin Global Hospitals offers advanced Plastic and Reconstructive Surgery services focused on restoring function, improving appearance, and rebuilding confidence through precise, safe, and modern surgical techniques.`,
+      overview: `Prachin Global Hospitals offers advanced Plastic and Reconstructive Surgery services focused on restoring function, improving appearance and rebuilding confidence through precise, safe and modern surgical techniques.`,
       moreoverview:
         "Our expert plastic surgeons provide both reconstructive and aesthetic procedures using evidence-based, patient-centric care.",
       diagnosticsMainTitle: "Our Services",
@@ -1933,7 +1958,7 @@ const SPECIALITIES = [
     banner: bannerEndocrinology,
     banner_m: bannerEndocrinology_m,
     sections: {
-      overview: `Prachin Global Hospitals provides comprehensive Endocrinology services for the diagnosis and management of hormonal, metabolic, and gland-related disorders with a focus on long-term health and balanced well-being.`,
+      overview: `Prachin Global Hospitals provides comprehensive Endocrinology services for the diagnosis and management of hormonal, metabolic and gland-related disorders with a focus on long-term health and balanced well-being.`,
       moreoverview: `Our expert endocrinologists deliver evidence-based, patient-centric care using advanced diagnostic tools and personalized treatment plans.`,
       diagnosticsTitle: "Conditions We Treat",
       diagnostics: [
@@ -1997,11 +2022,11 @@ const SPECIALITIES = [
     banner: bannerAnaesthesiology,
     banner_m: bannerAnaesthesiology_m,
         shortdesc:
-      "Specialized orthopedic care for children with bone, joint, spine, and growth-related conditions.",
+      "Prachin Global Hospitals provides advanced Anaesthesiology, Pain Management and ERAS (Enhanced Recovery After Surgery) services.",
     sections: {
-      overview: `Prachin Global Hospitals provides advanced Anaesthesiology, Pain Management, and ERAS (Enhanced Recovery After Surgery) services to ensure safe, comfortable, and pain-free care for all surgical and medical procedures.`,
+      overview: `Prachin Global Hospitals provides advanced Anaesthesiology, Pain Management and ERAS (Enhanced Recovery After Surgery) services to ensure safe, comfortable and pain-free care for all surgical and medical procedures.`,
 
-      moreoverview: `Our experienced anaesthesiologists deliver 24/7 support with precision monitoring, individualized anaesthesia planning, and enhanced recovery protocols for safer surgeries and faster healing.`,
+      moreoverview: `Our experienced anaesthesiologists deliver 24/7 support with precision monitoring, individualized anaesthesia planning and enhanced recovery protocols for safer surgeries and faster healing.`,
       images: [Anaesthesiologyimage1, Anaesthesiologyimage2],
       diagnosticsMainTitle: "Anaesthesia Services",
       diagnosticsTitle: "Comprehensive Anaesthesia Care",
@@ -2022,7 +2047,7 @@ const SPECIALITIES = [
         "Cardiology",
         "Diagnostic & minimally invasive procedures",
       ],
-      proceduresNote: `Focused on improving patient comfort, safety, and procedural outcomes.`,
+      proceduresNote: `Focused on improving patient comfort, safety and procedural outcomes.`,
       conditionstreatedtitle: "ERAS (Enhanced Recovery After Surgery)",
       conditionstreateddesc: `Our ERAS protocols focus on:`,
       conditionsTreated: [
@@ -2056,7 +2081,7 @@ const SPECIALITIES = [
         "Customized Anaesthesia Planning for Every Patient",
         "High Standards of Safety & Infection Control",
       ],
-      Quotationcontent: `At Prachin Global Hospitals, we combine advanced anaesthesia expertise with effective pain management and enhanced recovery care to ensure safer surgeries, improved comfort, and smoother recovery.`,
+      Quotationcontent: `At Prachin Global Hospitals, we combine advanced anaesthesia expertise with effective pain management and enhanced recovery care to ensure safer surgeries, improved comfort and smoother recovery.`,
     },
     doctors: [
       // {
@@ -2076,6 +2101,7 @@ const SPECIALITIES = [
       {
         id: 3,
         name: "DR. SD MOIZ MOHIUDDIN KHAN",
+        slug: "dr-sd-moiz-mohiuddin-khan",
         dignity: "CONSULTANT ANESTHESIOLOGIST & CRITICAL CARE INTENSIVIST",
         degree: "MBBS, MD (ANASTHESIA), BLS, ACLS PROVIDER (AHA), BCBR",
         image: MOHIUDDIN,
@@ -2135,6 +2161,7 @@ const SPECIALITIES = [
       {
         id: 18,
         name: "DR. SD MOIZ MOHIUDDIN KHAN",
+        slug: "dr-sd-moiz-mohiuddin-khan",
         dignity: "CONSULTANT ANESTHESIOLOGIST & CRITICAL CARE INTENSIVIST",
         degree: "MBBS, MD (ANASTHESIA), BLS, ACLS PROVIDER (AHA), BCBR",
         image: MOHIUDDIN,
@@ -2223,6 +2250,7 @@ const SPECIALITIES = [
       {
         id: 17,
         name: "DR MANDALAPU MOUNIKA",
+        slug: "dr-mandalapu-mounika",
         dignity:
           "CONSULTANT EMERGENCY MEDICINE, BLS & ACLS INSTRUCTOR, ATLS PROVIDER",
         degree: "MBBS, MEM, MRCEM",
@@ -2231,6 +2259,7 @@ const SPECIALITIES = [
       // {
       //   id: 2,
       //   name: "DR MANISHANKAR Y",
+      //   slug: "dr-manishankar-y",
       //   dignity: "HOD – CONSULTANT EMERGENCY MEDICINE",
       //   degree: "MBBS, MEM, FCCM",
       //   image: MANISHANKAR,
@@ -2261,7 +2290,7 @@ const SPECIALITIES = [
     banner: bannerPhysio,
     banner_m: bannerPhysio_m,
     sections: {
-      overview: `Prachin Global Hospitals offers advanced Physiotherapy and Rehabilitation services focused on restoring movement, reducing pain, and improving functional recovery after injury, surgery, or chronic musculoskeletal conditions.`,
+      overview: `Prachin Global Hospitals offers advanced Physiotherapy and Rehabilitation services focused on restoring movement, reducing pain and improving functional recovery after injury, surgery or chronic musculoskeletal conditions.`,
       moreoverview: `Our expert rehabilitation team provides personalised, goal-oriented recovery programs for patients of all ages.`,
       diagnosticsTitle: "Our Rehabilitation Services",
       diagnostics: [
@@ -2283,7 +2312,7 @@ const SPECIALITIES = [
         "Long-term joint protection strategies",
       ],
       conditionstreatedtitle: "Sports & Orthopedic Recovery Support",
-      conditionstreateddesc: `OWe support recovery from:`,
+      conditionstreateddesc: `We support recovery from:`,
       conditionsTreated: [
         "Ligament injuries (ACL, PCL)",
         "Meniscus & cartilage injuries",

@@ -227,7 +227,7 @@ const Footer = () => {
                   General Consultation
                 </Link>
                 <Link to="/specialities" className="hover:text-[#f37721]">
-                  Specialized Treatment
+                  Specialized Treatments
                 </Link>
                 <Link
                   to="/specialities/critical-care"
@@ -249,10 +249,10 @@ const Footer = () => {
               </h3>
               <ul className="flex flex-col 3xl:text-[15px] text-sm  text-white">
                 <Link to="/patient-resources" className="hover:text-[#f37721]">
-                  Patients Resources
+                  Patient Resources
                 </Link>
                 <Link to="/patient-services" className="hover:text-[#f37721]">
-                  Patients Services
+                  Patient Services
                 </Link>
                 <Link to="/contact" className="hover:text-[#f37721]">
                   Contact Us{" "}

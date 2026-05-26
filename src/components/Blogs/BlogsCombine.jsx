@@ -72,9 +72,7 @@ const BlogsCombine = () => {
 
         {blogs.length === 0 && (
           <div>
-            <h2 className="text-xl text-[#094ca0] font-bold font-manrope">
-              Under Construction
-            </h2>
+            
             <p>We Should be back shortly. Thank you for your patience.</p>
           </div>
         )}

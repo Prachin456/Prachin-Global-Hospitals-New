@@ -337,7 +337,7 @@ export default function ServiceContent() {
                 </p>
               )}
               {s.technologiesNote2 && (
-                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed italic">
+                <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] leading-relaxed">
                   {s.technologiesNote2}
                 </p>
               )}
@@ -399,11 +399,21 @@ export default function ServiceContent() {
         {doctors?.length > 0 && (
           <div className="w-full xl:w-[40%] relative my-10 xl:my-0">
             <div className="sticky top-40 space-y-6 bg-[#c8dded] rounded-[20px] p-8">
+              {data.slug === "emergency-medicine" && (
+                <h2 className="text-[16px] md:text-[20px] mb-4 font-manrope font-semibold leading-tight text-center text-black">
+                  Our Emergency Team
+                </h2>
+              )}
+              {data.slug === "critical-care" && (
+                <h2 className="text-[16px] md:text-[20px] mb-4 font-manrope font-semibold leading-tight text-center text-black">
+                  Our Critical Care Team
+                </h2>
+              )}
               {/* GRID HERE */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {doctors.map((value, index) => (
                   <Link
-                    to={`/doctors-profile/${value.id}`}
+                    to={`/doctors-profile/${value.slug}`}
                     key={index}
                     className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition"
                   >
@@ -426,6 +436,71 @@ export default function ServiceContent() {
                     </p>
                   </Link>
                 ))}
+                {data.slug === "emergency-medicine" && (
+                  <div className="flex flex-col gap-4">
+                    <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
+                      {/* Info */}
+                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
+                        Dr Vinod Kumar
+                      </h3>
+
+                      <p className="text-[#4D6E76] text-[13px] mt-1">
+                        MBBD, MEM
+                      </p>
+                    </div>
+                    <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
+                      {/* Info */}
+                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
+                        Dr Shabaz
+                      </h3>
+
+                      <p className="text-[#4D6E76] text-[13px] mt-1">
+                        MBBD, MEM
+                      </p>
+                    </div>
+                    <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
+                      {/* Info */}
+                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
+                        Dr Bala Ramya
+                      </h3>
+
+                      <p className="text-[#4D6E76] text-[13px] mt-1">
+                        MBBD, MEM
+                      </p>
+                    </div>
+                  </div>
+                )}
+                {data.slug === "critical-care" && (
+                  <div className="flex flex-col gap-4">
+                    <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
+                      {/* Info */}
+                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
+                        Dr Sirisha
+                      </h3>
+                      <p className="text-[#4D6E76] text-[13px] mt-1">
+                        MBBD, DNB
+                      </p>
+                    </div>
+                    <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
+                      {/* Info */}
+                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
+                        Dr Owaiz
+                      </h3>
+                      <p className="text-[#4D6E76] text-[13px] mt-1">
+                        MBBD, DNB
+                      </p>
+                    </div>
+                    <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
+                      {/* Info */}
+                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
+                        Dr Atif
+                      </h3>
+                      <p className="text-[#4D6E76] text-[13px] mt-1">
+                        MBBD, DNB
+                      </p>
+                    </div>
+                  </div>
+                )}
               </div>
             </div>
           </div>

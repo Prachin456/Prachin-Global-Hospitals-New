@@ -134,15 +134,15 @@ const PatientResources = () => {
   const faqs = [
     {
       q: "How to book an appointment?",
-      a: "You can book an appointment online through our Contact Us page or call our support number.",
+      a: "You can book an appointment online through our contact us page or call our support number.",
     },
     {
       q: "Do I need fasting before tests?",
-      a: "Yes, for certain tests like blood sugar, fasting for 8–10 hours is recommended.",
+      a: "Yes, for certain tests like blood sugar, fasting is recommended.",
     },
     {
       q: "How can I access my reports?",
-      a: "Reports can be accessed online via the patient portal or collected from the hospital.",
+      a: "Reports can be a collected from the hospital.",
     },
   ];
 
@@ -182,7 +182,7 @@ const PatientResources = () => {
                 </span>
               </h2>
               <p className="text-[14px] 3xl:text-[15px] font-normal xl:pe-20  text-[#66686C]">
-                Reach out to our friendly team for appointments, inquiries, or
+                Reach out to our friendly team for appointments, inquiries or
                 support. We are committed to responding quickly and guiding you
                 to care.
               </p>
