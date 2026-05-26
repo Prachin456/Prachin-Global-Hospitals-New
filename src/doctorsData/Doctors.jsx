@@ -526,13 +526,11 @@ export const doctors = [
     dignity: "CONSULTANT NEUROSURGEON",
     degree: "MBBS, MS, MCh (NEURO SURGERY)",
     image: PAVAN,
-
     about: [
       "<strong>DR E PAVAN KUMAR</strong> is a Consultant Neurosurgeon specializing in brain, spine and nervous system surgeries. He is experienced in treating neurological disorders with advanced surgical techniques. His goal is to improve patients’ neurological health and quality of life.",
     ],
 
     specialization: "Neurosurgery & Spine Surgery",
-
     currentRole: "Consultant Neurosurgeon",
     experience: "4",
     education: ["MBBS", "MS", "MCh (Neuro Surgery)"],

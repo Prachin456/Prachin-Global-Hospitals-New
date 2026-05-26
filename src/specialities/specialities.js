@@ -2103,7 +2103,6 @@ const SPECIALITIES = [
       overview: `Prachin Global Hospitals offers advanced Critical Care and Intensive Care Unit (ICU) services for life-threatening and complex medical conditions, with 24/7 expert monitoring, rapid response and life-saving interventions.`,
 
       moreoverview: `Our ICU is designed to meet international standards, ensuring precision care, continuous monitoring and compassionate support when every second matters.`,
-
       diagnosticsTitle: "Advanced ICU Facilities",
       diagnostics: [
         "Fully Equipped, Continuously Monitored ICU Beds",
