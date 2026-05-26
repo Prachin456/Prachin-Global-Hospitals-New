@@ -1,5 +1,5 @@
 import React from "react";
-import homeBanner from "../../assets/images/Founder Image copy.jpg";
+import homeBanner from "../../assets/images/Chairman-Sir-final.jpg";
 export default function OurChairman() {
   return (
     <section

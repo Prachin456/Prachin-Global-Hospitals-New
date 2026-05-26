@@ -5,15 +5,15 @@ import CountUp from "./CountUp";
 export default function StatsSection() {
   const stats = [
     { value: 600, label: "Happy Patients" },
-    { value: 600, label: "Patients Treated" },
+    // { value: 600, label: "Patients Treated" },
     { value: 50, label: "Expert Doctors" },
-    { value: 200, label: "Successful Surgeries" },
+    // { value: 200, label: "Successful Surgeries" },
   ];
 
   return (
-    <div className="bg-[#094ca0] mx-4  rounded-2xl">
+    <div className="bg-[#094ca0] mx-4  rounded-2xl ">
       <section className="">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 text-center">
+        <div className="grid grid-cols-1 sm:grid-cols-2 text-center">
           {stats.map((item, index) => (
             <div
               key={index}
