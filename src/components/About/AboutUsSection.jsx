@@ -1,7 +1,7 @@
 import React from "react";
 import EastIcon from "@mui/icons-material/East";
 import banner from "../../assets/images/about_us_aside.jpg";
-import feedback_Card from "../../assets/images/chairman_2.jpeg";
+import feedback_Card from "../../assets/images/Chairman-Sir-final.jpg";
 import pentagon from "../../assets/images/pentagon.png";
 import { HashLink } from "react-router-hash-link";
 export default function AboutUsSection() {
@@ -37,8 +37,8 @@ export default function AboutUsSection() {
                     <h6 className="text-black text-[15px]">
                       Shri Alapati Venkateswara Rao
                     </h6>
-                    <p className="text-[#4D6E76] text-[15px]">
-                      CHAIRMAN Prachin Hospital
+                    <p className="text-[#4D6E76] text-[12px]">
+                       Founder, Chairman & Managing Director <br /> Prachin Global Hospitals
                     </p>
                   </div>
                 </div>

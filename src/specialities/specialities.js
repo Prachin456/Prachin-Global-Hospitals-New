@@ -175,7 +175,7 @@ import MOUNIKA from "../assets/images/Doctors/Dr.Mounika.jpg";
 import MOHIUDDIN from "../assets/images/Doctors/Dr.Mouiz.jpg";
 import SHAMILI from "../assets/images/Doctors/Dr.Shamili.jpg";
 import KALYAN from "../assets/images/Doctors/Dr.Kalyan.jpg";
-import VAMSHI from "../assets/images/Doctor.jpg";
+// import VAMSHI from "../assets/images/Doctor.jpg";
 import MANISHANKAR from "../assets/images/Doctor.jpg";
 // import SINDHUJA from '../assets/images/Doctors/DR-Y-L-SINDHUJA.jpg';
 
@@ -1471,13 +1471,13 @@ const SPECIALITIES = [
           "MBBS, MS (GENERAL SURGERY), FELLOW IN MINIMAL ACCESS SURGERY (FMAS)",
         image: SYAMBABU,
       },
-      {
-        id: 3,
-        name: "DR VAMSHI KRISHNA S",
-        dignity: "CONSULTANT GENERAL SURGEON",
-        degree: "MBBS, MS (GENERAL SURGERY)",
-        image: VAMSHI,
-      },
+      // {
+      //   id: 3,
+      //   name: "DR VAMSHI KRISHNA S",
+      //   dignity: "CONSULTANT GENERAL SURGEON",
+      //   degree: "MBBS, MS (GENERAL SURGERY)",
+      //   image: VAMSHI,
+      // },
       // {
       //   id: 4,
       //   name: "Dr. Sneha Patel",

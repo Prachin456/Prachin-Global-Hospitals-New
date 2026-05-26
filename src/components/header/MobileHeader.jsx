@@ -166,10 +166,10 @@ export default function MobileHeader({ open, setOpen }) {
                 <Link to="/doctors" onClick={closeMenu}>
                   All Doctors
                 </Link>
-                <Link to="/doctors/emergency" onClick={closeMenu}>
+                <Link to="/specialities/emergency-medicine" onClick={closeMenu}>
                   Emergency Team
                 </Link>
-                <Link to="/doctors/critical-care" onClick={closeMenu}>
+                <Link to="/specialities/critical-care" onClick={closeMenu}>
                   Critical Care
                 </Link>
               </div>

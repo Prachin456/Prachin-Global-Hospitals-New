@@ -19,7 +19,7 @@ import MOHIUDDIN from "../assets/images/Doctors/Dr.Mouiz.jpg";
 import SHAMILI from "../assets/images/Doctors/Dr.Shamili.jpg";
 import KALYAN from "../assets/images/Doctors/Dr.Kalyan.jpg";
 import PAVAN from "../assets/images/Doctors/Dr.Pavan_Kumar_Ediga.jpg";
-import VAMSHI from "../assets/images/Doctor.jpg";
+// import VAMSHI from "../assets/images/Doctor.jpg";
 import MANISHANKAR from "../assets/images/Doctor.jpg";
 
 export const doctors = [
@@ -497,30 +497,30 @@ export const doctors = [
       "Prachin Global Hospitals",
     ],
   },
-  {
-    id: 21,
-    name: "DR VAMSHI KRISHNA S",
-    dignity: "CONSULTANT GENERAL SURGEON",
-    degree: "MBBS, MS (GENERAL SURGERY)",
-    image: VAMSHI,
+  // {
+  //   id: 21,
+  //   name: "DR VAMSHI KRISHNA S",
+  //   dignity: "CONSULTANT GENERAL SURGEON",
+  //   degree: "MBBS, MS (GENERAL SURGERY)",
+  //   image: VAMSHI,
 
-    about: [
-      "<strong>DR VAMSHI KRISHNA S</strong> is a Consultant General Surgeon with expertise in advanced surgical procedures. He specializes in diagnosing and treating a wide range of surgical conditions. His focus is on providing safe and effective patient care.",
-    ],
+  //   about: [
+  //     "<strong>DR VAMSHI KRISHNA S</strong> is a Consultant General Surgeon with expertise in advanced surgical procedures. He specializes in diagnosing and treating a wide range of surgical conditions. His focus is on providing safe and effective patient care.",
+  //   ],
 
-    specialization: "General Surgery",
+  //   specialization: "General Surgery",
 
-    currentRole: "Consultant General Surgeon",
-    experience: "5",
-    education: ["MBBS", "MS (General Surgery)"],
+  //   currentRole: "Consultant General Surgeon",
+  //   experience: "5",
+  //   education: ["MBBS", "MS (General Surgery)"],
 
-    details: [
-      "Gender: Male",
-      "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
-      "Prachin Global Hospitals",
-    ],
-  },
+  //   details: [
+  //     "Gender: Male",
+  //     "Languages: Telugu, English, Hindi",
+  //     "Consultation: 10:00 AM – 5:00 PM",
+  //     "Prachin Global Hospitals",
+  //   ],
+  // },
   {
     id: 22,
     name: "DR E PAVAN KUMAR",
