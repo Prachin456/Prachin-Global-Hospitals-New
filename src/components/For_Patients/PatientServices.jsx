@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React from "react";
 import bg_image from "../../assets/images/about_illu.jpg";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 import RoundTheClock from "./RoundTheClock";
