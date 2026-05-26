@@ -112,7 +112,7 @@ const GalleryTabs = () => {
     },
     {
       id: 5,
-      title: "Pulmanology Training By Dr Anusha",
+      title: "Pulmonology Training By Dr Anusha",
       thumbnail: PulmanologyPhotos[0],
       images: PulmanologyPhotos,
     },

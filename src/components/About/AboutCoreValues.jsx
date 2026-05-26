@@ -19,7 +19,7 @@ const AboutCoreValues = () => {
     },
     {
       title: " Precision",
-      desc: "Committed to precision and accuracy in diagnosis, treatment, clinical outcomes, and documentation through rigorous evidence-based practices.",
+      desc: "Committed to precision and accuracy in diagnosis, treatment, clinical outcomes and documentation through rigorous evidence-based practices.",
       img: about_icon_3,
     },
     {

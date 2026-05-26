@@ -74,7 +74,7 @@ export default function Testimonials() {
 
             <p className="text-[#2f373e] text-[14px] 3xl:text-[15px] text-left  xl:w-auto max-w-2xl font-manrope mt-4">
               Dedicated to providing expert healthcare advanced technology,
-              experienced professionals, and personalized treatments to ensure
+              experienced professionals and personalized treatments to ensure
               your well-being and a healthier future.
             </p>
             <Link to='/contact' className="group mt-8 flex items-center justify-between bg-[#094ca0] text-white px-6 py-3 rounded-full w-fit gap-4 border border-[#094ca0] hover:bg-transparent hover:text-[#f37721] hover:border-[#f37721] transition">

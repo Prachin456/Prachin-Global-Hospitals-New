@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: " What services does Prachin Global Hospitals offer? ",
-    a: "Prachin Global Hospitals is a multispeciality healthcare facility providing a wide range of medical services, including general medicine, surgery, orthopaedics, gynaecology, pediatrics, emergency care, diagnostics, and more.",
+    a: "Prachin Global Hospitals is a multispeciality healthcare facility providing a wide range of medical services, including general medicine, surgery, orthopedics, gynaecology, pediatrics, emergency care, diagnostics and more.",
   },
   {
     q: " Do you provide 24×7 emergency services? ",

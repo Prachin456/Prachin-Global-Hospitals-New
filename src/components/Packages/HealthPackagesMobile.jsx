@@ -1509,7 +1509,7 @@ const HealthPackagesMobile = () => {
           onClick={() => setActiveId(activeId === 13 ? null : 13)}
           className={`${activeId === 13 ? "bg-transparent text-[#F37721] border-[#F37721]" : "bg-[#C8DDED] text-black   border-[#C8DDED]"} border flex  font-medium justify-between items-center px-6 py-2 cursor-pointer rounded-2xl transition-all duration-300`}
         >
-          <span className="font-bold text-sm">CANCER SCREENIG</span>{" "}
+          <span className="font-bold text-sm">CANCER SCREENING</span>{" "}
           <span className="bg-[#f5d1b9] text-[#f37721] rounded-full w-9 h-9 flex items-center justify-center text-[16px] md:text-[18px]">
             {activeId === 13 ? (
               <SouthIcon fontSize="small" />

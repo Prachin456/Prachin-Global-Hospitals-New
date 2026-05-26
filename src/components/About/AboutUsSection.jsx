@@ -87,20 +87,18 @@ export default function AboutUsSection() {
             the best possible outcomes for patients.
           </p>
           <p className="text-[#788793] text-sm 3xl:text-[15px] text-justify xl:w-auto max-w-2xl font-manrope mt-1">
-            Hospitals is equipped with advanced Cathlab, CTVS Theatre,
+            Hospital is equipped with advanced Cathlab, CTVS Theatre,
             Transplant Operation Theatres, and Robotic Operation Theatre
             facility, enabling complex and minimally invasive procedure with the
             greater accuracy, faster recovery and enhanced patient safety. Our
             infrastructure supports for Medical, Surgical all Super Speciality
-            care with round the clock Intensive Care-Critical Care with the
-            patient centric care. We have equipped with comprehensive
-            Diagnostics and Treatment services, including an Advanced Clinical
-            Laboratory with high end Radiology Department
+            Care with round the clock Intensive Care-Critical Care with the
+            patient centric care.
           </p>
           <p className="text-[#788793] text-sm 3xl:text-[15px] text-justify xl:w-auto max-w-2xl font-manrope mt-1">
-            We have equipped with comprehensive Diagnostics and Treatment
+            We have equipped with comprehensive Diagnostics and Treatment 
             services, including an Advanced Clinical Laboratory with high end
-            Radiology Department includes MRI, CT, MAMMOGRAPHY, NEURO LAB,
+            Radiology Department which includes MRI, CT, MAMMOGRAPHY, NEURO LAB,
             DIALYSIS, BMD (Bone Mineral Density), CATHLAB USG and dedicated
             Chemotherapy services. These facilities ensure accurate diagnosis
             and timely treatment as a one stop healthcare solution for all
@@ -109,11 +107,11 @@ export default function AboutUsSection() {
             the stringent Quality Protocols.
           </p>
           <p className="text-[#788793] text-sm 3xl:text-[15px] text-justify xl:w-auto max-w-2xl font-manrope mt-1">
-            We ensure uninterrupted patient care provides a fully equipped 24/7
+            We ensure uninterrupted patient care by providing a fully equipped 24/7
             Pharmacy facility access to essential and specialised medications.
           </p>
           <p className="text-[#788793] text-sm 3xl:text-[15px] text-justify xl:w-auto max-w-2xl font-manrope mt-1">
-            Our strength lies on highly qualified and experienced Doctors, Paramedics, Nursing Staff and Patient Care team, who are dedicated in providing ethical, patient centric care round the clock. We strives with a strong focus safety, innovation, clinical excellence and trusted destination for advanced health care services where advanced technology meets compassionate care.
+            Our strength lies on highly qualified and experienced Doctors, Paramedics, Nursing Staff and Patient Care team, who are dedicated in providing ethical, patient centric care round the clock. We strive with a strong focus safety, innovation, clinical excellence and trusted destination for advanced health care services where advanced technology meets compassionate care.
           </p>
         </div>
       </div>

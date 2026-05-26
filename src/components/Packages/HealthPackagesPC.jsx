@@ -15,10 +15,11 @@ const HealthPackages = () => {
     { id: 7, name: "COMPREHENSIVE GASTRO CHECK-UP" },
     { id: 8, name: "LUNG CARE CHECK-UP" },
     { id: 9, name: "MASTER HEALTH CHECK-UP" },
+    
     { id: 10, name: "PREGNANCY PROFILE" },
     { id: 11, name: "DIABETIC CHECK-UP" },
     { id: 12, name: "WELL WOMEN CHECK-UP" },
-    { id: 13, name: "CANCER SCREENIG" },
+    { id: 13, name: "CANCER SCREENING" },
     { id: 14, name: "EXECUTIVE HEALTH CHECK UP" },
   ];
   return (

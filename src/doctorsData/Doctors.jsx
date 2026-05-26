@@ -104,31 +104,31 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
   {
     id: 4,
     name: "DR BINDU BHARGAVI CH",
-    dignity: "CONSULTANT OBSTETRICIAN & GYNEACOLOGIST AND LAPAROSCOPIC SURGEON",
+    dignity: "CONSULTANT OBSTETRICIAN & GYNAECOLOGIST AND LAPAROSCOPIC SURGEON",
     degree: "MBBS, DGO, DNB, FMAS, DMAS, FRM",
     image: BINDU,
 
     about: [
-      "<strong>DR BINDU BHARGAVI CH</strong> is a Consultant Obstetrician & Gynecologist and Laparoscopic Surgeon. She provides expert care in women’s health, pregnancy, and gynecological treatments. She is skilled in modern laparoscopic procedures for women.",
+      "<strong>DR BINDU BHARGAVI CH</strong> is a Consultant Obstetrician & Gynaecologist and Laparoscopic Surgeon. She provides expert care in women’s health, pregnancy and gynaecological treatments. She is skilled in modern laparoscopic procedures for women.",
     ],
 
-    specialization: "Obstetrics, Gynecology & Laparoscopic Surgery",
+    specialization: "Obstetrics, Gynaecology & Laparoscopic Surgery",
 
-    currentRole: "Consultant Obstetrician & Gynecologist",
+    currentRole: "Consultant Obstetrician & Gynaecologist",
     experience: "7",
     education: ["MBBS", "DGO", "DNB", "FMAS", "DMAS", "FRM"],
 
     details: [
       "Gender: Female",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -136,12 +136,12 @@ export const doctors = [
     id: 5,
     name: "DR CHETAN NARRA",
     dignity:
-      "CONSULTANT ORTHOPEDICS & JOINT REPLACEMENT AND PAEDIATRICS ORTHOPEDIC SURGEON",
+      "CONSULTANT ORTHOPEDICS & JOINT REPLACEMENT AND PEDIATRICS ORTHOPEDIC SURGEON",
     degree: "MBBS, MS (ORTHO), FELLOW IN JOINT REPLACEMENT (FIJR)",
     image: CHETAN,
 
     about: [
-      "<strong>DR CHETAN NARRA</strong> is a Consultant Orthopedic & Joint Replacement Surgeon specializing in pediatric orthopedics. He treats bone, joint, and mobility disorders with advanced orthopedic techniques. He is committed to restoring movement and improving quality of life.",
+      "<strong>DR CHETAN NARRA</strong> is a Consultant Orthopedic & Joint Replacement Surgeon specializing in pediatric orthopedics. He treats bone, joint and mobility disorders with advanced orthopedic techniques. He is committed to restoring movement and improving quality of life.",
     ],
 
     specialization: "Orthopedics, Joint Replacement & Pediatric Orthopedics",
@@ -157,7 +157,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -171,7 +171,7 @@ export const doctors = [
     image: RAMESH,
 
     about: [
-      "<strong>DR RAMESH CHANDRA VADAPALLI</strong> is a Senior Consultant in Joint Replacement, Arthroscopy & Sports Medicine. He specializes in orthopedic surgeries, sports injuries, and joint replacement treatments. His expertise helps patients regain strength and mobility effectively.",
+      "<strong>DR RAMESH CHANDRA VADAPALLI</strong> is a Senior Consultant in Joint Replacement, Arthroscopy & Sports Medicine. He specializes in orthopedic surgeries, sports injuries and joint replacement treatments. His expertise helps patients regain strength and mobility effectively.",
     ],
 
     specialization: "Joint Replacement, Arthroscopy & Sports Medicine",
@@ -191,7 +191,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -211,7 +211,7 @@ export const doctors = [
     image: ANUSHA,
 
     about: [
-      "<strong>DR ANUSHA KANTHETI</strong> is a Consultant Pulmonologist & Somnologist. She specializes in respiratory diseases, lung care, and sleep-related disorders. She focuses on improving breathing health and sleep quality for patients.",
+      "<strong>DR ANUSHA KANTHETI</strong> is a Consultant Pulmonologist & Somnologist. She specializes in respiratory diseases, lung care and sleep-related disorders. She focuses on improving breathing health and sleep quality for patients.",
     ],
 
     specialization: "Pulmonology, Respiratory Medicine & Sleep Disorders",
@@ -228,7 +228,7 @@ export const doctors = [
     details: [
       "Gender: Female",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -259,7 +259,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -271,7 +271,7 @@ export const doctors = [
     image: PURVA,
 
     about: [
-      "<strong>DR PURVA ARTHAM</strong> is a Consultant ENT, Head & Neck Skull Base Surgeon. She specializes in ear, nose, throat, and complex skull base surgeries. Her expertise includes advanced surgical treatment for head and neck disorders.",
+      "<strong>DR PURVA ARTHAM</strong> is a Consultant ENT, Head & Neck Skull Base Surgeon. She specializes in ear, nose, throat and complex skull base surgeries. Her expertise includes advanced surgical treatment for head and neck disorders.",
     ],
 
     specialization: "ENT, Head & Neck & Skull Base Surgery",
@@ -283,7 +283,7 @@ export const doctors = [
     details: [
       "Gender: Female",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -295,7 +295,7 @@ export const doctors = [
     image: AVINASH,
 
     about: [
-      "<strong>DR AVINASH BASWARAJU</strong> is a Consultant Maxillofacial & Face Reconstructive Surgeon. He specializes in facial trauma, jaw surgery, and reconstructive procedures. He is committed to restoring facial function and appearance with precision.",
+      "<strong>DR AVINASH BASWARAJU</strong> is a Consultant Maxillofacial & Face Reconstructive Surgeon. He specializes in facial trauma, jaw surgery and reconstructive procedures. He is committed to restoring facial function and appearance with precision.",
     ],
 
     specialization: "Maxillofacial & Face Reconstructive Surgery",
@@ -311,7 +311,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 09:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -327,7 +327,6 @@ export const doctors = [
     ],
 
     specialization: "Dental Surgery & Preventive Dentistry",
-
     currentRole: "Consultant Dental Surgeon",
     experience: "7",
     education: ["BDS", "MDS"],
@@ -335,7 +334,7 @@ export const doctors = [
     details: [
       "Gender: Female",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 09:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -366,7 +365,7 @@ export const doctors = [
     details: [
       "Gender: Female",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -390,7 +389,7 @@ export const doctors = [
     details: [
       "Gender: Female",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -449,51 +448,51 @@ export const doctors = [
       "Prachin Global Hospitals",
     ],
   },
-  {
-    id: 19,
-    name: "DR MANISHANKAR Y",
-    dignity: "HOD – CONSULTANT EMERGENCY MEDICINE",
-    degree: "MBBS, MEM, FCCM",
-    image: MANISHANKAR,
+  // {
+  //   id: 19,
+  //   name: "DR MANISHANKAR Y",
+  //   dignity: "HOD – CONSULTANT EMERGENCY MEDICINE",
+  //   degree: "MBBS, MEM, FCCM",
+  //   image: MANISHANKAR,
 
-    about: [
-      "<strong>DR MANISHANKAR Y</strong> is the Head of the Emergency Medicine Department. He specializes in emergency and critical care management. He leads the emergency team in providing rapid and effective lifesaving treatment.",
-    ],
+  //   about: [
+  //     "<strong>DR MANISHANKAR Y</strong> is the Head of the Emergency Medicine Department. He specializes in emergency and critical care management. He leads the emergency team in providing rapid and effective lifesaving treatment.",
+  //   ],
 
-    specialization: "Emergency Medicine & Critical Care",
+  //   specialization: "Emergency Medicine & Critical Care",
 
-    currentRole: "HOD – Consultant Emergency Medicine",
-    experience: "15",
-    education: ["MBBS", "MEM", "FCCM"],
+  //   currentRole: "HOD – Consultant Emergency Medicine",
+  //   experience: "15",
+  //   education: ["MBBS", "MEM", "FCCM"],
 
-    details: [
-      "Gender: Male",
-      "Languages: Telugu, English, Hindi",
-      "Consultation: 24/7 Emergency Care",
-      "Prachin Global Hospitals",
-    ],
-  },
+  //   details: [
+  //     "Gender: Male",
+  //     "Languages: Telugu, English, Hindi",
+  //     "Consultation: 24/7 Emergency Care",
+  //     "Prachin Global Hospitals",
+  //   ],
+  // },
   {
     id: 20,
     name: "DR GADDAM SHAMILI",
-    dignity: "CONSULTANT OBSTETRICIAN & GYNECOLOGIST",
+    dignity: "CONSULTANT OBSTETRICIAN & GYNAECOLOGIST",
     degree: "MS (OBG), MRCOG - INFERTILITY",
     image: SHAMILI,
 
     about: [
-      "<strong>DR GADDAM SHAMILI</strong> is a Consultant Obstetrician & Gynecologist specializing in women’s healthcare and pregnancy management. She provides expert care in gynecology, infertility, and maternal wellness. She is committed to ensuring safe and compassionate treatment for women of all ages.",
+      "<strong>DR GADDAM SHAMILI</strong> is a Consultant Obstetrician & Gynaecologist specializing in women’s healthcare and pregnancy management. She provides expert care in gynecology, infertility and maternal wellness. She is committed to ensuring safe and compassionate treatment for women of all ages.",
     ],
 
-    specialization: "Obstetrics, Gynecology & Infertility",
+    specialization: "Obstetrics, Gynaecology & Infertility",
 
-    currentRole: "Consultant Obstetrician & Gynecologist",
+    currentRole: "Consultant Obstetrician & Gynaecologist",
     experience: "5",
     education: ["MS (OBG)", "MRCOG - Infertility"],
 
     details: [
       "Gender: Female",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -517,7 +516,7 @@ export const doctors = [
   //   details: [
   //     "Gender: Male",
   //     "Languages: Telugu, English, Hindi",
-  //     "Consultation: 10:00 AM – 5:00 PM",
+  //     "Consultation: 9:00 AM – 5:00 PM",
   //     "Prachin Global Hospitals",
   //   ],
   // },
@@ -529,7 +528,7 @@ export const doctors = [
     image: PAVAN,
 
     about: [
-      "<strong>DR E PAVAN KUMAR</strong> is a Consultant Neurosurgeon specializing in brain, spine, and nervous system surgeries. He is experienced in treating neurological disorders with advanced surgical techniques. His goal is to improve patients’ neurological health and quality of life.",
+      "<strong>DR E PAVAN KUMAR</strong> is a Consultant Neurosurgeon specializing in brain, spine and nervous system surgeries. He is experienced in treating neurological disorders with advanced surgical techniques. His goal is to improve patients’ neurological health and quality of life.",
     ],
 
     specialization: "Neurosurgery & Spine Surgery",
@@ -541,7 +540,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -572,7 +571,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -596,7 +595,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },
@@ -608,7 +607,7 @@ export const doctors = [
     image: about_dr_1,
 
     about: [
-      "<strong>DR SURESH BABU VALLEPU</strong> is a Consultant Neuro Physician specializing in the diagnosis and treatment of neurological disorders. He provides expert care for conditions such as stroke, epilepsy, migraines, and nerve-related problems.",
+      "<strong>DR SURESH BABU VALLEPU</strong> is a Consultant Neuro Physician specializing in the diagnosis and treatment of neurological disorders. He provides expert care for conditions such as stroke, epilepsy, migraines and nerve-related problems.",
     ],
 
     specialization: "Neurology & Neuro Medicine",
@@ -620,7 +619,7 @@ export const doctors = [
     details: [
       "Gender: Male",
       "Languages: Telugu, English, Hindi",
-      "Consultation: 10:00 AM – 5:00 PM",
+      "Consultation: 9:00 AM – 5:00 PM",
       "Prachin Global Hospitals",
     ],
   },

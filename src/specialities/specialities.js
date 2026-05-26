@@ -185,7 +185,7 @@ const SPECIALITIES = [
     title: "Cardiology & CTVS Surgery",
     icon: cardiologyIcon,
     shortdesc:
-      "Prachin Global Hospital’s Cardiology Department provides advanced, world-class cardiac care.",
+      "Prachin Global Hospitals Cardiology Department provides advanced, world-class cardiac care.",
     banner: bannerCardio,
     banner_m: bannerCardio_m,
     sections: {
@@ -355,7 +355,7 @@ const SPECIALITIES = [
     title: "Neurosurgery",
     icon: neuroIcon,
     shortdesc:
-      "At Prachin Global Hospital, the Department of Neurosurgery stands as a center of excellence.",
+      "At Prachin Global Hospitals, the Department of Neurosurgery stands as a center of excellence.",
     banner: bannerneuroSurgery,
     banner_m: bannerneuroSurgery_m,
     sections: {
@@ -412,7 +412,7 @@ const SPECIALITIES = [
     title: "Oncology",
     icon: oncologyIcon,
     shortdesc:
-      "Prachin Global Hospital’s Medical Oncology Department offers modern chemotherapy care.",
+      "Prachin Global Hospitals Medical Oncology Department offers modern chemotherapy care.",
     banner: bannerOncology,
     banner_m: bannerOncology_m,
     sections: {
@@ -484,7 +484,7 @@ const SPECIALITIES = [
     title: "Brain & Spine Surgery",
     icon: spineIcon,
     shortdesc:
-      "Prachin Global Hospital’s Spine Surgery Department offers advanced diagnostic and surgical care.",
+      "Prachin Global Hospitals Spine Surgery Department offers advanced diagnostic and surgical care.",
     banner: bannerBrain,
     banner_m: bannerBrain_m,
     sections: {
@@ -548,7 +548,7 @@ const SPECIALITIES = [
     banner_m: bannerGastroenterology_m,
     icon: gastroenterologyIcon,
     shortdesc:
-      "Prachin Global Hospital’s Gastroenterology Department provides advanced, comprehensive digestive care.",
+      "Prachin Global Hospitals Gastroenterology Department provides advanced, comprehensive digestive care.",
     sections: {
       overview: `Prachin Global Hospitals well-equipped Gastroenterology Department provides comprehensive treatment to patients with stomach ailments. Whether you require Diagnostic Tests, Endoscopic Procedures or Specialized treatments for addressing your Gastro issues, our Gastroenterologists are committed to delivering optimal outcomes.`,
       moreoverview: `Prachin Global Hospitals ensures that patients receive the highest quality care with advanced diagnostic and therapeutic procedures to address a wide range of gastrointestinal disorders. Additionally, we deliver specialized services such as Haemorrhoidal Band Ligation, aimed at offering effective solutions for specific conditions. Rest assured that at our Gastroenterology Department. `,
@@ -628,7 +628,7 @@ const SPECIALITIES = [
     title: "Surgical Gastroenterology",
     icon: surgicalgastroenterologyIcon,
     shortdesc:
-      "Prachin Global Hospital’s Surgical Gastroenterology Department offers advanced digestive surgery.",
+      "Prachin Global Hospitals Surgical Gastroenterology Department offers advanced digestive surgery.",
     banner: bannersurgicalgastroenterology,
     banner_m: bannersurgicalgastroenterology_m,
     sections: {
@@ -691,14 +691,14 @@ const SPECIALITIES = [
   },
   {
     slug: "orthopedics-joint-replacements",
-    title: "Orthopaedics & Joint Replacement",
+    title: "Orthopedics & Joint Replacement",
     icon: orthopedicsIcon,
     shortdesc:
-      "Prachin Global Hospital’s Orthopaedics & Joint Replacement Department offers advanced care.",
+      "Prachin Global Hospitals Orthopedics & Joint Replacement Department offers advanced care.",
     banner: bannerOrthopedics,
     banner_m: bannerOrthopedics_m,
     sections: {
-      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopaedic Hospitals in Telangana, our Orthopaedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Heap Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision, and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Paediatric Orthopaedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
+      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopaedic Hospitals in Telangana, our Orthopaedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Heap Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision, and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Paediatric Orthopedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
       proceduresTitle: "Advanced Orthopedic Care",
       procedures: [
         "Robotic Knee & Hip Replacement ",
@@ -758,11 +758,11 @@ const SPECIALITIES = [
     title: "Arthroscopy, Arthroplasty",
     icon: arthroscopyIcon,
     shortdesc:
-      "Prachin Global Hospital’s Arthroscopy & Arthroplasty Department offers advanced joint care.",
+      "Prachin Global Hospitals Arthroscopy & Arthroplasty Department offers advanced joint care.",
     banner: bannerArthroscopy,
     banner_m: bannerArthroscopy_m,
     sections: {
-      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopaedic Hospitals in Telangana, our Orthopaedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Hepa Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision, and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Paediatric Orthopaedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
+      overview: `Prachin Global Hospitals widely exploring as one of the best Orthopaedic Hospitals in Telangana, our Orthopaedic Division, led by internationally trained Surgeons, performs complex and high-precision procedures for the full range of Bone, Joint, Ligament, Tendon, Muscle and Spine conditions. With state-of-the-art Laminar-airflow, Hepa Filters Operating Theatres, advanced imaging and a multidisciplinary team approach, we ensure uncompromised safety, precision, and rapid recovery. Our programs include robotic Knee and Hip Replacement, Advanced Arthroscopy, Joint preservation, Sports Injury Management, Spine Surgery, Paediatric Orthopedics and comprehensive rehabilitation—delivering superior outcomes with minimal discomfort and shorter hospital stays.`,
       proceduresTitle: "Arthroscopy – Minimally Invasive Joint Care",
       proceduresDescription: `Advanced keyhole procedures for:`,
       procedures: [
@@ -834,7 +834,7 @@ const SPECIALITIES = [
     title: "Urology",
     icon: urologyIcon,
     shortdesc:
-      "The Department of Urology at Prachin Global Hospital is dedicated to the comprehensive diagnosis",
+      "The Department of Urology at Prachin Global Hospitals is dedicated to the comprehensive diagnosis.",
     banner: bannerUrology,
     banner_m: bannerUrology_m,
     sections: {
@@ -903,7 +903,7 @@ const SPECIALITIES = [
     title: "Pulmonology",
     icon: pulmonologyIcon,
     shortdesc:
-      "Department of Pulmonary and Lung Sciences is home to a highly skilled team of experienced pulmonologists",
+      "Department of Pulmonary and Lung Sciences is home to a highly skilled team of experienced pulmonologists.",
     banner: bannerPulmonology,
     banner_m: bannerPulmonology_m,
     sections: {
@@ -1058,7 +1058,7 @@ const SPECIALITIES = [
     title: "Vascular Surgery",
     icon: vascularIcon,
     shortdesc:
-      "Vascular diseases affect arteries, veins, and lymphatic vessels, impacting circulation.",
+      "Vascular diseases affect arteries, veins and lymphatic vessels, impacting circulation.",
     banner: bannerVascular,
     banner_m: bannerVascular_m,
     sections: {
@@ -1204,7 +1204,7 @@ const SPECIALITIES = [
     banner: bannerRheumatology,
     banner_m: bannerRheumatology_m,
     shortdesc:
-      "Rheumatic diseases are conditions that affect the joints, tendons, ligaments, bones, and muscles.",
+      "Rheumatic diseases are conditions that affect the joints, tendons, ligaments, bones and muscles.",
     sections: {
       overview: `Prachin Global Hospitals provides advanced Rheumatology care for disorders affecting joints, muscles, bones, ligaments, and connective tissues. Our expert rheumatologists deliver accurate diagnosis and evidence-based treatment focused on pain relief, improved mobility, and long-term disease control.`,
       proceduresTitle: "Common Symptoms",
@@ -1291,7 +1291,7 @@ const SPECIALITIES = [
     title: "ENT",
     icon: ENTIcon,
     shortdesc:
-      "ENT Department provides advanced care for ear, nose, and throat conditions.",
+      "ENT Department provides advanced care for ear, nose and throat conditions.",
     banner: bannerENT,
     banner_m: bannerENT_m,
     sections: {
@@ -1563,11 +1563,11 @@ const SPECIALITIES = [
     title: "Pediatrics & Neonatology",
     icon: pediatricsIcon,
     shortdesc:
-      "Pediatrics & Neonatology provides comprehensive care for infants, children, and adolescents.",
+      "Pediatrics & Neonatology provides comprehensive care for infants, children and adolescents.",
     banner: bannerPediatrics,
     banner_m: bannerPediatrics_m,
     sections: {
-      overview: `Prachin Global Hospitals provides comprehensive Pediatric and Neonatal care for infants, children, and adolescents with a focus on growth, development, prevention, and advanced medical treatment.`,
+      overview: `Prachin Global Hospitals provides comprehensive Pediatric and Neonatal care for infants, children and adolescents with a focus on growth, development, prevention, and advanced medical treatment.`,
       moreoverview: `Our experienced pediatricians and neonatologists deliver compassionate, evidence-based care from birth through adolescence.`,
       diagnosticsTitle: "Pediatric Care Services",
       diagnostics: [
@@ -1629,11 +1629,11 @@ const SPECIALITIES = [
     category: "core",
     icon: pedisurgeryIcon,
     shortdesc:
-      "Advanced pediatric surgical care for newborns, children, and adolescents with specialized treatments.",
+      "Advanced pediatric surgical care for newborns, children and adolescents with specialized treatments.",
     banner: bannerpediatricsurgery,
     banner_m: bannerpediatricsurgery_m,
     sections: {
-      overview: `The Pediatric Surgery Department at Prachin Global Hospitals is dedicated to providing specialized surgical care for newborns, infants, children, and adolescents with compassion, precision, and advanced medical expertise. Our department offers comprehensive evaluation, diagnosis, and treatment for a wide range of pediatric surgical conditions, ensuring the highest standards of safety and care for every child.`,
+      overview: `The Pediatric Surgery Department at Prachin Global Hospitals is dedicated to providing specialized surgical care for newborns, infants, children and adolescents with compassion, precision, and advanced medical expertise. Our department offers comprehensive evaluation, diagnosis and treatment for a wide range of pediatric surgical conditions, ensuring the highest standards of safety and care for every child.`,
       moreoverview: `We provide treatment for congenital anomalies, neonatal surgical conditions, gastrointestinal disorders, hernias, appendicitis, urological conditions, trauma care, pediatric tumors, and minimally invasive laparoscopic surgeries. Our experienced pediatric surgeons work closely with pediatricians, anesthesiologists, intensivists, and nursing teams to ensure complete and coordinated care throughout the treatment process.`,
       whychoosetitle: "Why Choose Us",
       whychoosepoints: [
@@ -1996,6 +1996,8 @@ const SPECIALITIES = [
     icon: anaesthesiologyIcon,
     banner: bannerAnaesthesiology,
     banner_m: bannerAnaesthesiology_m,
+        shortdesc:
+      "Specialized orthopedic care for children with bone, joint, spine, and growth-related conditions.",
     sections: {
       overview: `Prachin Global Hospitals provides advanced Anaesthesiology, Pain Management, and ERAS (Enhanced Recovery After Surgery) services to ensure safe, comfortable, and pain-free care for all surgical and medical procedures.`,
 
@@ -2095,10 +2097,12 @@ const SPECIALITIES = [
     icon: CriticalCareIcon,
     banner: bannerCritical,
     banner_m: bannerCritical_m,
+        shortdesc:
+      "Prachin Global Hospitals offers advanced Critical Care and Intensive Care Unit (ICU) services.",
     sections: {
-      overview: `Prachin Global Hospitals offers advanced Critical Care and Intensive Care Unit (ICU) services for life-threatening and complex medical conditions, with 24/7 expert monitoring, rapid response, and life-saving interventions.`,
+      overview: `Prachin Global Hospitals offers advanced Critical Care and Intensive Care Unit (ICU) services for life-threatening and complex medical conditions, with 24/7 expert monitoring, rapid response and life-saving interventions.`,
 
-      moreoverview: `Our ICU is designed to meet international standards, ensuring precision care, continuous monitoring, and compassionate support when every second matters.`,
+      moreoverview: `Our ICU is designed to meet international standards, ensuring precision care, continuous monitoring and compassionate support when every second matters.`,
 
       diagnosticsTitle: "Advanced ICU Facilities",
       diagnostics: [
@@ -2125,12 +2129,12 @@ const SPECIALITIES = [
         "Trauma & Accident-Related Injuries",
         "Multi-Organ Dysfunction",
       ],
-      Quotationcontent: `At Prachin Global Hospitals, our Critical Care team delivers continuous expert monitoring and life-saving treatment with precision, speed, and compassion to ensure the best possible outcomes.`,
+      Quotationcontent: `At Prachin Global Hospitals, our Critical Care team delivers continuous expert monitoring and life-saving treatment with precision, speed and compassion to ensure the best possible outcomes.`,
       images: [CriticalCareimage1, CriticalCareimage2],
     },
     doctors: [
       {
-        id: 1,
+        id: 18,
         name: "DR. SD MOIZ MOHIUDDIN KHAN",
         dignity: "CONSULTANT ANESTHESIOLOGIST & CRITICAL CARE INTENSIVIST",
         degree: "MBBS, MD (ANASTHESIA), BLS, ACLS PROVIDER (AHA), BCBR",
@@ -2165,8 +2169,10 @@ const SPECIALITIES = [
     icon: emergencyIcon,
     banner: bannerEmergency,
     banner_m: bannerEmergency_m,
+        shortdesc:
+      "Prachin Global Hospitals provides 24/7 Emergency Medicine & Trauma Care.",
     sections: {
-      overview: `Prachin Global Hospitals provides 24/7 Emergency Medicine & Trauma Care with rapid expert response for all medical, surgical, and trauma emergencies. Our highly trained emergency physicians, trauma surgeons, and critical care teams deliver immediate, coordinated, and life-saving treatment with precision, safety, and compassion.`,
+      overview: `Prachin Global Hospitals provides 24/7 Emergency Medicine & Trauma Care with rapid expert response for all medical, surgical and trauma emergencies. Our highly trained emergency physicians, trauma surgeons and critical care teams deliver immediate, coordinated and life-saving treatment with precision, safety and compassion.`,
       diagnosticsMainTitle: "Emergency & Trauma Services",
       diagnosticsTitle: "24/7 Emergency Response",
       diagnostics: [
@@ -2211,25 +2217,25 @@ const SPECIALITIES = [
         "Multispecialty Surgical Backup (24/7)",
         "Skilled Emergency Nursing & Paramedic Teams",
       ],
-      Quotationcontent: `At Prachin Global Hospitals, our Emergency & Trauma Care team is available 24/7 to deliver rapid diagnosis, immediate intervention, and life-saving treatment with precision, compassion, and excellence.`,
+      Quotationcontent: `At Prachin Global Hospitals, our Emergency & Trauma Care team is available 24/7 to deliver rapid diagnosis, immediate intervention and life-saving treatment with precision, compassion and excellence.`,
       images: [emergencyimage1, emergencyimage2],
     },
     doctors: [
       {
-        id: 1,
+        id: 17,
         name: "DR MANDALAPU MOUNIKA",
         dignity:
           "CONSULTANT EMERGENCY MEDICINE, BLS & ACLS INSTRUCTOR, ATLS PROVIDER",
         degree: "MBBS, MEM, MRCEM",
         image: MOUNIKA,
       },
-      {
-        id: 2,
-        name: "DR MANISHANKAR Y",
-        dignity: "HOD – CONSULTANT EMERGENCY MEDICINE",
-        degree: "MBBS, MEM, FCCM",
-        image: MANISHANKAR,
-      },
+      // {
+      //   id: 2,
+      //   name: "DR MANISHANKAR Y",
+      //   dignity: "HOD – CONSULTANT EMERGENCY MEDICINE",
+      //   degree: "MBBS, MEM, FCCM",
+      //   image: MANISHANKAR,
+      // },
       // {
       //   id: 3,
       //   name: "Dr. Kiran Kumar",

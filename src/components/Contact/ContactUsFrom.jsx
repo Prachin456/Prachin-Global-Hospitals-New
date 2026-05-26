@@ -134,11 +134,12 @@ const ContactUsFrom = () => {
               We’re Here To Help
               <br />
               <span className="text-[#f37721] font-normal italic font-instrumental">
-                You Anytime Support
+                Your Anytime Support
               </span>
             </h2>
             <p className="text-base font-normal font-manrope   text-[#66686C]">
-              Reach out to our friendly team for appointments, inquiries, or
+              Reach out to our friendly team for appointments, inquiries
+               or
               support. We are committed to responding quickly and guiding you to
               care.
             </p>

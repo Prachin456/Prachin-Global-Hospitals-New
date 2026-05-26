@@ -56,7 +56,7 @@ const CareerForms = () => {
               <p className="3xl:text-[15px] text-sm text-[#2f373e] mt-2">
                 Join Prachin Global Hospitals and build a rewarding career in a
                 professional healthcare environment. We welcome passionate,
-                dedicated, and skilled candidates across multiple departments to
+                dedicated and skilled candidates across multiple departments to
                 grow with our team and deliver exceptional patient care.
               </p>
             </div>

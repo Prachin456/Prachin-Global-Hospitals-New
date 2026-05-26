@@ -9,7 +9,7 @@ export default function HomeProcess() {
     {
       id: "02",
       title: "Medical Consultation",
-      desc: "Consult for expert solutions, Detailed evaluation, and Individual counselling for your concerns.",
+      desc: "Consult for expert solutions, detailed evaluation and individual counselling for your concerns.",
     },
     {
       id: "03",
