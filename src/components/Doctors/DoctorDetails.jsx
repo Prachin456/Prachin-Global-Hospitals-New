@@ -6,13 +6,10 @@ import BookAppointmentMobile from "../home/BookAppointmentMobile";
 import AboutDoctors from "../About/AboutDoctors";
 import EastIcon from "@mui/icons-material/East";
 import { doctors } from "../../doctorsData/Doctors";
-import { Link, useParams, useLocation  } from "react-router-dom";
+import { Link, useParams  } from "react-router-dom";
 
 export default function DoctorDetails() {
   
-const location = useLocation();
-
-
 const { slug } = useParams();
 
 const doctor = doctors.find(

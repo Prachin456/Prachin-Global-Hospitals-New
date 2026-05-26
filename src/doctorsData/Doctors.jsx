@@ -20,8 +20,7 @@ import SHAMILI from "../assets/images/Doctors/Dr.Shamili.jpg";
 import KALYAN from "../assets/images/Doctors/Dr.Kalyan.jpg";
 import PAVAN from "../assets/images/Doctors/Dr.Pavan_Kumar_Ediga.jpg";
 // import VAMSHI from "../assets/images/Doctor.jpg";
-import MANISHANKAR from "../assets/images/Doctor.jpg";
-
+// import MANISHANKAR from "../assets/images/Doctor.jpg";
 export const doctors = [
   {
     id: 1,

@@ -1,5 +1,4 @@
 import React from "react";
-import EastIcon from "@mui/icons-material/East";
 import Rating from "react-rating";
 import { FaStar } from "react-icons/fa";
 import { Swiper, SwiperSlide } from "swiper/react";
