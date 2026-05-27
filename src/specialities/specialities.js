@@ -321,7 +321,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR E PAVAN KUMAR",
+        name: "DR. E PAVAN KUMAR",
          slug: "dr-e-pavan-kumar",
         dignity: "CONSULTANT NEUROSURGEON",
         degree: "MBBS, MS, MCh (NEURO SURGERY)",
@@ -329,7 +329,7 @@ const SPECIALITIES = [
       },
       {
         id: 2,
-        name: "DR SURESH BABU VALLEPU",
+        name: "DR. SURESH BABU VALLEPU",
            slug: "dr-suresh-babu-vallepu",
         dignity: "CONSULTANT NEURO PHYSICIAN",
         degree: "MBBS, MD (GENERAL MEDICINE), DM (NEUROLOGY)",
@@ -380,7 +380,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR E PAVAN KUMAR",
+        name: "DR. E PAVAN KUMAR",
          slug: "dr-e-pavan-kumar",
         dignity: "CONSULTANT NEUROSURGEON",
         degree: "MBBS, MS, MCh (NEURO SURGERY)",
@@ -453,7 +453,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR KALYAN VANGARA",
+        name: "DR. KALYAN VANGARA",
           slug: "dr-kalyan-vangara",
         dignity: "CONSULTANT SURGICAL ONCOLOGIST",
         degree:
@@ -727,7 +727,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR CHETAN NARRA ",
+        name: "DR. CHETAN NARRA ",
         slug: "dr-chetan-narra",
         dignity:
           "CONSULTANT ORTHOPEDICS & JOINT REPLACEMENT AND PAEDIATRICS ORTHOPEDIC SURGEON",
@@ -736,7 +736,7 @@ const SPECIALITIES = [
       },
       {
         id: 2,
-        name: "DR RAMESH CHANDRA VADAPALLI ",
+        name: "DR. RAMESH CHANDRA VADAPALLI ",
          slug: "dr-ramesh-chandra-vadapalli",
         dignity:
           "SENIOR CONSULTANT JOINT REPLACEMENT, ARTHROSCOPY & SPORTS MEDICINE SURGEON",
@@ -805,7 +805,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR RAMESH CHANDRA VADAPALLI ",
+        name: "DR. RAMESH CHANDRA VADAPALLI ",
          slug: "dr-ramesh-chandra-vadapalli",
         dignity:
           "SENIOR CONSULTANT JOINT REPLACEMENT, ARTHROSCOPY & SPORTS MEDICINE SURGEON",
@@ -815,7 +815,7 @@ const SPECIALITIES = [
       },
       {
         id: 2,
-        name: "DR CHETAN NARRA",
+        name: "DR. CHETAN NARRA",
         slug: "dr-chetan-narra",
         dignity:
           "CONSULTANT ORTHOPEDICS & JOINT REPLACEMENT AND PAEDIATRICS ORTHOPEDIC SURGEON",
@@ -978,7 +978,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR ANUSHA KANTHETI",
+        name: "DR. ANUSHA KANTHETI",
          slug: "dr-anusha-kantheti",
         dignity: "CONSULTANT PULMONOLOGIST & SOMNOLOGIST",
         degree:
@@ -1033,7 +1033,7 @@ const SPECIALITIES = [
     doctors: [
         {
         id: 1,
-        name: "DR RAMESH CHANDRA VADAPALLI ",
+        name: "DR. RAMESH CHANDRA VADAPALLI ",
          slug: "dr-ramesh-chandra-vadapalli",
         dignity:
           "SENIOR CONSULTANT JOINT REPLACEMENT, ARTHROSCOPY & SPORTS MEDICINE SURGEON",
@@ -1180,7 +1180,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR RANGANATH",
+        name: "DR. RANGANATH",
          slug: "dr-ranganath",
         dignity: "CONSULTANT NEPHROLOGIST",
         degree: "MBBS, MD, DM (NEPHROLOGY)",
@@ -1270,7 +1270,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR RAMKRISHNA PURAMWAR",
+        name: "DR. RAMKRISHNA PURAMWAR",
         slug: "dr-ramkrishna-puramwar",
         dignity: "CONSULTANT GENERAL MEDICINE & RHEUMATOLOGIST",
         degree: "MBBS, MD (GENERAL MEDICINE), FELLOWSHIP IN RHEUMATOLOGY",
@@ -1346,7 +1346,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR PURVA ARTHAM",
+        name: "DR. PURVA ARTHAM",
          slug: "dr-purva-artham",
         dignity: "CONSULTANT ENT, HEAD & NECK, SKULL BASE SURGEON",
         degree: "MBBS, MS (ENT), SKULL BASE SURGERY (MALAYSIA)",
@@ -1404,7 +1404,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR RAMKRISHNA PURAMWAR",
+        name: "DR. RAMKRISHNA PURAMWAR",
         slug: "dr-ramkrishna-puramwar",
         dignity: "CONSULTANT GENERAL MEDICINE & RHEUMATOLOGIST",
         degree: "MBBS, MD (GENERAL MEDICINE), FELLOWSHIP IN RHEUMATOLOGY",
@@ -1473,7 +1473,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR E DEBARAJU REDDY",
+        name: "DR. E DEBARAJU REDDY",
         slug: "dr-e-debaraju-reddy",
         dignity:
           "CONSULTANT GENERAL & LAPAROSCOPIC SURGEON AND CHIEF MEDICAL SUPERITENDENT",
@@ -1482,7 +1482,7 @@ const SPECIALITIES = [
       },
       {
         id: 2,
-        name: "DR SYAM BABU KATURI",
+        name: "DR. SYAM BABU KATURI",
         slug: "dr-syam-babu-katuri",
         dignity: "CONSULTANT GENERAL, LAPAROSCOPIC & LASER SURGEON",
         degree:
@@ -1547,7 +1547,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR AMULYA ",
+        name: "DR. AMULYA ",
          slug: "dr-amulya",
         dignity: "CONSULTANT CLINICAL NUTRITIONIST",
         degree: "BACHELORS IN CLINICAL NUTRITION & DIETETICS",
@@ -1555,7 +1555,7 @@ const SPECIALITIES = [
       },
       {
         id: 2,
-        name: "DR BINDU BHARGAVI CH",
+        name: "DR. BINDU BHARGAVI CH",
          slug: "dr-bindu-bhargavi-ch",
         dignity:
           "CONSULTANT OBSTETRICIAN & GYNEACOLOGIST AND LAPAROSCOPIC SURGEON",
@@ -1564,7 +1564,7 @@ const SPECIALITIES = [
       },
       {
         id: 3,
-        name: "DR GADDAM SHAMILI",
+        name: "DR. GADDAM SHAMILI",
         slug: "dr-gaddam-shamili",
         dignity: "CONSULTANT OBSTETRICIAN & GYNAECOLOGIST",
         degree: "MS (OBG), MRCOG - INFERTILITY",
@@ -1616,7 +1616,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR SUNEEL KUMAR KOMMINENI",
+        name: "DR. SUNEEL KUMAR KOMMINENI",
         slug: "dr-suneel-kumar-kommineni",
         dignity: "CONSULTANT PEDIATRICIAN & NEONATOLOGIST",
         degree: "MBBS, MD (PEDIATRICS), FELLOWSHIP IN NEONATOLOGY ",
@@ -1668,7 +1668,7 @@ const SPECIALITIES = [
     // doctors: [
     //   {
     //     id: 1,
-    //     name: "DR MADHUSUDHAN KOGILA",
+    //     name: "DR. MADHUSUDHAN KOGILA",
     //     dignity: "CONSULTANT PHYSIOTHERAPIST",
     //     degree: "MASTERS IN SPORTS AND MUSCULOSKELETAL REHABILITATION",
     //     image: Doctor1,
@@ -1720,7 +1720,7 @@ const SPECIALITIES = [
     // doctors: [
     //   {
     //     id: 1,
-    //     name: "DR MADHUSUDHAN KOGILA",
+    //     name: "DR. MADHUSUDHAN KOGILA",
     //     dignity: "CONSULTANT PHYSIOTHERAPIST",
     //     degree: "MASTERS IN SPORTS AND MUSCULOSKELETAL REHABILITATION",
     //     image: Doctor1,
@@ -1788,7 +1788,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 1,
-        name: "DR AVINASH BASWARAJU",
+        name: "DR. AVINASH BASWARAJU",
         slug: "dr-avinash-baswaraju",
         dignity: "CONSULTANT MAXILLO FACIAL & FACE RECONSTRUCTIVE SURGEON",
         degree: "MDS, MPH (AUS), FELLOWSHIP IN FACE RECONSTRUCTIVE SURGERY ",
@@ -1796,7 +1796,7 @@ const SPECIALITIES = [
       },
       {
         id: 2,
-        name: "DR SAMANVITHA S",
+        name: "DR. SAMANVITHA S",
          slug: "dr-samanvitha-s",
         dignity: "CONSULTANT DENTAL SURGEON",
         degree: "BDS, MDS",
@@ -1858,7 +1858,7 @@ const SPECIALITIES = [
       // },
       {
         id: 2,
-        name: "DR SAMANVITHA S",
+        name: "DR. SAMANVITHA S",
          slug: "dr-samanvitha-s",
         dignity: "CONSULTANT DENTAL SURGEON",
         degree: "BDS, MDS",
@@ -2249,7 +2249,7 @@ const SPECIALITIES = [
     doctors: [
       {
         id: 17,
-        name: "DR MANDALAPU MOUNIKA",
+        name: "DR. MANDALAPU MOUNIKA",
         slug: "dr-mandalapu-mounika",
         dignity:
           "CONSULTANT EMERGENCY MEDICINE, BLS & ACLS INSTRUCTOR, ATLS PROVIDER",

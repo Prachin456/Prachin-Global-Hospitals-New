@@ -440,32 +440,32 @@ export default function ServiceContent() {
                   <div className="flex flex-col gap-4">
                     <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
                       {/* Info */}
-                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
-                        Dr Vinod Kumar
+                      <h3 className="font-semibold text-[15px] md:text-[17px] uppercase text-[#5187af]">
+                        Dr. Vinod Kumar
                       </h3>
 
                       <p className="text-[#4D6E76] text-[13px] mt-1">
-                        MBBD, MEM
+                        MBBS, MEM
                       </p>
                     </div>
                     <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
                       {/* Info */}
-                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
-                        Dr Shabaz
+                      <h3 className="font-semibold text-[15px] md:text-[17px] uppercase text-[#5187af]">
+                        Dr. Shabaz
                       </h3>
 
                       <p className="text-[#4D6E76] text-[13px] mt-1">
-                        MBBD, MEM
+                        MBBS, MEM
                       </p>
                     </div>
                     <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
                       {/* Info */}
-                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
-                        Dr Bala Ramya
+                      <h3 className="font-semibold text-[15px] md:text-[17px] uppercase text-[#5187af]">
+                        Dr. Bala Ramya
                       </h3>
 
                       <p className="text-[#4D6E76] text-[13px] mt-1">
-                        MBBD, MEM
+                        MBBS, MEM
                       </p>
                     </div>
                   </div>
@@ -474,29 +474,29 @@ export default function ServiceContent() {
                   <div className="flex flex-col gap-4">
                     <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
                       {/* Info */}
-                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
-                        Dr Sirisha
+                      <h3 className="font-semibold text-[15px] md:text-[17px] uppercase text-[#5187af]">
+                        Dr. Sirisha
                       </h3>
                       <p className="text-[#4D6E76] text-[13px] mt-1">
-                        MBBD, DNB
+                        MBBS, DNB
                       </p>
                     </div>
                     <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
                       {/* Info */}
-                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
-                        Dr Owaiz
+                      <h3 className="font-semibold text-[15px] md:text-[17px] uppercase text-[#5187af]">
+                        Dr. Owaiz
                       </h3>
                       <p className="text-[#4D6E76] text-[13px] mt-1">
-                        MBBD, DNB
+                        MBBS, DNB
                       </p>
                     </div>
                     <div className="bg-white rounded-2xl shadow-md p-4 flex flex-col items-center text-center hover:shadow-lg transition">
                       {/* Info */}
-                      <h3 className="font-semibold text-[15px] md:text-[17px] text-[#5187af]">
-                        Dr Atif
+                      <h3 className="font-semibold text-[15px] md:text-[17px] uppercase text-[#5187af]">
+                        Dr. Atif
                       </h3>
                       <p className="text-[#4D6E76] text-[13px] mt-1">
-                        MBBD, DNB
+                        MBBS, DNB
                       </p>
                     </div>
                   </div>
